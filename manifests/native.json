@@ -3526,6 +3526,12 @@
       "moduleName": "path-is-absolute",
       "replacements": ["path.isAbsolute"]
     },
+    "path-is-inside": {
+      "type": "module",
+      "moduleName": "path-is-inside",
+      "replacements": ["path.relative"],
+      "url": {"type": "e18e", "id": "is-path-inside"}
+    },
     "path-parse": {
       "type": "module",
       "moduleName": "path-parse",
