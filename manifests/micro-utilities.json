@@ -621,7 +621,7 @@
     "snippet::lowercase-first-character": {
       "id": "snippet::lowercase-first-character",
       "type": "simple",
-      "description": "You can lowercase the first character.",
+      "description": "You can lowercase the first character using the built-in `toLowerCase`.",
       "example": "string.charAt(0).toLowerCase() + string.slice(1)"
     },
     "snippet::math-random": {
