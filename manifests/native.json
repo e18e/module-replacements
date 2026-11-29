@@ -3521,7 +3521,7 @@
       "type": "module",
       "moduleName": "path-is-inside",
       "replacements": ["path.relative"],
-      "url": {"type": "e18e", "id": "path-is-inside"}
+      "url": {"type": "e18e", "id": "is-path-inside"}
     },
     "path-parse": {
       "type": "module",
