@@ -6,7 +6,7 @@
 
 <!-- Describe your changes in detail. Why is this change required? What problem does it solve? -->
 
-<!-- If you used AI tools to help with this contribution, please ensure the PR description and code reflect your own understanding.
+<!-- If you used AI tools to help with this contribution, please follow AGENTS.md and ensure the PR description and code reflect your own understanding.
      Write in your own voice rather than copying AI-generated text. -->
 
 <!----------------------------------------------------------------------
