@@ -2181,15 +2181,6 @@
       "nodeFeatureId": {"moduleName": "node:tty", "exportName": "WriteStream"},
       "url": {"type": "node", "id": "api/tty.html#writestreamgetcolordepthenv"}
     },
-    "tty.WriteStream.prototype.hasColors": {
-      "id": "tty.WriteStream.prototype.hasColors",
-      "type": "native",
-      "nodeFeatureId": {"moduleName": "node:tty", "exportName": "WriteStream"},
-      "url": {
-        "type": "node",
-        "id": "api/tty.html#writestreamhascolorscount-env"
-      }
-    },
     "util.inherits": {
       "id": "util.inherits",
       "type": "native",
@@ -2204,15 +2195,6 @@
       "type": "native",
       "url": {"type": "node", "id": "api/util.html#utilpromisifyoriginal"},
       "nodeFeatureId": {"moduleName": "util", "exportName": "promisify"}
-    },
-    "util.styleText": {
-      "id": "util.styleText",
-      "type": "native",
-      "nodeFeatureId": {"moduleName": "node:util", "exportName": "styleText"},
-      "url": {
-        "type": "node",
-        "id": "api/util.html#utilstyletextformat-text-options"
-      }
     },
     "zeptomatch": {
       "id": "zeptomatch",
@@ -3732,11 +3714,7 @@
     "supports-color": {
       "type": "module",
       "moduleName": "supports-color",
-      "replacements": [
-        "util.styleText",
-        "tty.WriteStream.prototype.hasColors",
-        "tty.WriteStream.prototype.getColorDepth"
-      ]
+      "replacements": ["tty.WriteStream.prototype.getColorDepth"]
     },
     "symbol.prototype.description": {
       "type": "module",
