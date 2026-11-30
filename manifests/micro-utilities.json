@@ -675,7 +675,7 @@
     "snippet::object-shallow-equal": {
       "id": "snippet::object-shallow-equal",
       "type": "simple",
-      "description": "You can compare the number of own keys and then use `Array.prototype.every` with `Object.hasOwn` to check each value with `===`.",
+      "description": "To check if objects are shallow equal, you can compare the number of own keys and their values instead.",
       "example": "const shallowEqual = (a, b) =>\n  a === b ||\n  (typeof a === 'object' && a !== null && typeof b === 'object' && b !== null &&\n    Object.keys(a).length === Object.keys(b).length &&\n    Object.keys(a).every((key) => Object.hasOwn(b, key) && a[key] === b[key]))"
     },
     "snippet::path-key": {
@@ -1649,10 +1649,7 @@
     "shallow-equal": {
       "type": "module",
       "moduleName": "shallow-equal",
-      "replacements": [
-        "snippet::object-shallow-equal",
-        "snippet::array-shallow-equal"
-      ]
+      "replacements": ["snippet::object-shallow-equal"]
     },
     "shallowequal": {
       "type": "module",
