@@ -2202,6 +2202,12 @@
         "compatKey": "api.structuredClone"
       }
     },
+    "tty.WriteStream.prototype.getColorDepth": {
+      "id": "tty.WriteStream.prototype.getColorDepth",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:tty", "exportName": "WriteStream"},
+      "url": {"type": "node", "id": "api/tty.html#writestreamgetcolordepthenv"}
+    },
     "util.inherits": {
       "id": "util.inherits",
       "type": "native",
@@ -3792,6 +3798,11 @@
       "type": "module",
       "moduleName": "string_decoder",
       "replacements": ["string_decoder"]
+    },
+    "supports-color": {
+      "type": "module",
+      "moduleName": "supports-color",
+      "replacements": ["tty.WriteStream.prototype.getColorDepth"]
     },
     "symbol.prototype.description": {
       "type": "module",
