@@ -3126,6 +3126,11 @@
       "moduleName": "iterator.prototype",
       "replacements": ["Iterator"]
     },
+    "json3": {
+      "type": "module",
+      "moduleName": "json3",
+      "replacements": ["JSON"]
+    },
     "jsonify": {
       "type": "module",
       "moduleName": "jsonify",
