@@ -3965,6 +3965,11 @@
       "moduleName": "url-parse",
       "replacements": ["URL"]
     },
+    "url-polyfill": {
+      "type": "module",
+      "moduleName": "url-polyfill",
+      "replacements": ["URL"]
+    },
     "user-home": {
       "type": "module",
       "moduleName": "user-home",
