@@ -2276,6 +2276,11 @@
       "moduleName": "abort-controller",
       "replacements": ["AbortController"]
     },
+    "abortcontroller-polyfill": {
+      "type": "module",
+      "moduleName": "abortcontroller-polyfill",
+      "replacements": ["AbortController"]
+    },
     "aggregate-error": {
       "type": "module",
       "moduleName": "aggregate-error",
