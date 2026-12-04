@@ -2851,7 +2851,7 @@
       "type": "module",
       "moduleName": "formdata-polyfill",
       "replacements": ["FormData"],
-      "url": {"type": "e18e", "id": "formdata-polyfill"}
+      "url": {"type": "e18e", "id": "form-data"}
     },
     "from": {
       "type": "module",
