@@ -2868,6 +2868,12 @@
       "replacements": ["lodash-underscore", "es-toolkit", "remeda"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
+    "unfetch": {
+      "type": "module",
+      "moduleName": "unfetch",
+      "replacements": ["fetch", "ofetch", "ky"],
+      "url": {"type": "e18e", "id": "fetch"}
+    },
     "universal-deep-strict-equal": {
       "type": "module",
       "moduleName": "universal-deep-strict-equal",
