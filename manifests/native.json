@@ -2657,6 +2657,11 @@
       "replacements": ["import.meta"],
       "url": {"type": "e18e", "id": "desm"}
     },
+    "domexception": {
+      "type": "module",
+      "moduleName": "domexception",
+      "replacements": ["DOMException"]
+    },
     "duplexer": {
       "type": "module",
       "moduleName": "duplexer",
