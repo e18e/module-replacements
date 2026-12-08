@@ -1801,6 +1801,15 @@
         "compatKey": "javascript.classes.public_class_fields"
       }
     },
+    "crypto.createHash": {
+      "id": "crypto.createHash",
+      "type": "native",
+      "url": {
+        "type": "node",
+        "id": "api/crypto.html#cryptocreatehashalgorithm-options"
+      },
+      "nodeFeatureId": {"moduleName": "crypto", "exportName": "createHash"}
+    },
     "crypto.randomBytes": {
       "id": "crypto.randomBytes",
       "type": "native",
@@ -3047,6 +3056,11 @@
       "type": "module",
       "moduleName": "has-typed-arrays",
       "replacements": ["has-typed-arrays"]
+    },
+    "hasha": {
+      "type": "module",
+      "moduleName": "hasha",
+      "replacements": ["crypto.createHash"]
     },
     "hasown": {
       "type": "module",
