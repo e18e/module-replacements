@@ -3582,6 +3582,11 @@
       "moduleName": "p-map-series",
       "replacements": ["Array.fromAsync"]
     },
+    "p-reflect": {
+      "type": "module",
+      "moduleName": "p-reflect",
+      "replacements": ["Promise.allSettled"]
+    },
     "p-try": {
       "type": "module",
       "moduleName": "p-try",
