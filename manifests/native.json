@@ -72,6 +72,11 @@
         "compatKey": "javascript.builtins.TypedArray.slice"
       }
     },
+    "--enable-source-maps": {
+      "id": "--enable-source-maps",
+      "type": "native",
+      "url": {"type": "node", "id": "api/cli.html#--enable-source-maps"}
+    },
     "AbortController": {
       "id": "AbortController",
       "type": "native",
@@ -2260,6 +2265,12 @@
       "moduleName": "@babel/plugin-transform-object-rest-spread",
       "replacements": ["spread_syntax"]
     },
+    "@cspotcode/source-map-support": {
+      "type": "module",
+      "moduleName": "@cspotcode/source-map-support",
+      "replacements": ["--enable-source-maps"],
+      "url": {"type": "e18e", "id": "source-map-support"}
+    },
     "@ungap/structured-clone": {
       "type": "module",
       "moduleName": "@ungap/structured-clone",
@@ -3718,6 +3729,12 @@
       "moduleName": "simple-concat",
       "replacements": ["streamConsumers"],
       "url": {"type": "e18e", "id": "concat-stream"}
+    },
+    "source-map-support": {
+      "type": "module",
+      "moduleName": "source-map-support",
+      "replacements": ["--enable-source-maps"],
+      "url": {"type": "e18e", "id": "source-map-support"}
     },
     "starts-with": {
       "type": "module",
