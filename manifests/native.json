@@ -2865,6 +2865,11 @@
       "moduleName": "fast-json-parse",
       "replacements": ["JSON"]
     },
+    "fast-text-encoding": {
+      "type": "module",
+      "moduleName": "fast-text-encoding",
+      "replacements": ["EncodingAPI"]
+    },
     "fetch-blob": {
       "type": "module",
       "moduleName": "fetch-blob",
