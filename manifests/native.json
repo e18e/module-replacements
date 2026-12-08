@@ -1914,6 +1914,12 @@
       "url": {"type": "node", "id": "api/fs.html#promises-api"},
       "nodeFeatureId": {"moduleName": "fs"}
     },
+    "fs.promises.cp": {
+      "id": "fs.promises.cp",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs/promises", "exportName": "cp"},
+      "url": {"type": "node", "id": "api/fs.html#fspromisescpsrc-dest-options"}
+    },
     "fs.promises.mkdir": {
       "id": "fs.promises.mkdir",
       "type": "native",
@@ -3411,6 +3417,12 @@
       "type": "module",
       "moduleName": "native-promise-only",
       "replacements": ["Promise"]
+    },
+    "ncp": {
+      "type": "module",
+      "moduleName": "ncp",
+      "replacements": ["fs.promises.cp"],
+      "url": {"type": "e18e", "id": "ncp"}
     },
     "node-abort-controller": {
       "type": "module",
