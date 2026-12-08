@@ -3567,6 +3567,11 @@
       "moduleName": "own-keys",
       "replacements": ["Reflect.ownKeys"]
     },
+    "p-any": {
+      "type": "module",
+      "moduleName": "p-any",
+      "replacements": ["Promise.any"]
+    },
     "p-defer": {
       "type": "module",
       "moduleName": "p-defer",
