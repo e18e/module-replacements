@@ -575,6 +575,12 @@
         "compatKey": "javascript.builtins.BigInt"
       }
     },
+    "Blob": {
+      "id": "Blob",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/Blob"},
+      "webFeatureId": {"featureId": "file", "compatKey": "api.Blob"}
+    },
     "Buffer.alloc": {
       "id": "Buffer.alloc",
       "type": "native",
@@ -757,6 +763,12 @@
       "type": "native",
       "url": {"type": "mdn", "id": "Web/API/EventTarget"},
       "webFeatureId": {"featureId": "events", "compatKey": "api.EventTarget"}
+    },
+    "File": {
+      "id": "File",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/File"},
+      "webFeatureId": {"featureId": "file", "compatKey": "api.File"}
     },
     "FormData": {
       "id": "FormData",
@@ -1890,6 +1902,12 @@
       "nodeFeatureId": {"moduleName": "node:fs", "exportName": "existsSync"},
       "url": {"type": "node", "id": "api/fs.html#fsexistssyncpath"}
     },
+    "fs.openAsBlob": {
+      "id": "fs.openAsBlob",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs", "exportName": "openAsBlob"},
+      "url": {"type": "node", "id": "api/fs.html#fsopenasblobpath-options"}
+    },
     "fs.promises": {
       "id": "fs.promises",
       "type": "native",
@@ -2846,6 +2864,12 @@
       "type": "module",
       "moduleName": "fast-json-parse",
       "replacements": ["JSON"]
+    },
+    "fetch-blob": {
+      "type": "module",
+      "moduleName": "fetch-blob",
+      "replacements": ["Blob", "File", "fs.openAsBlob"],
+      "url": {"type": "e18e", "id": "fetch-blob"}
     },
     "filter-array": {
       "type": "module",
