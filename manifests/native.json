@@ -1914,6 +1914,12 @@
       "url": {"type": "node", "id": "api/fs.html#promises-api"},
       "nodeFeatureId": {"moduleName": "fs"}
     },
+    "fs.promises.cp": {
+      "id": "fs.promises.cp",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs/promises", "exportName": "cp"},
+      "url": {"type": "node", "id": "api/fs.html#fspromisescpsrc-dest-options"}
+    },
     "fs.promises.mkdir": {
       "id": "fs.promises.mkdir",
       "type": "native",
@@ -2623,6 +2629,16 @@
       "moduleName": "concat-stream",
       "replacements": ["streamConsumers"],
       "url": {"type": "e18e", "id": "concat-stream"}
+    },
+    "copy-file": {
+      "type": "module",
+      "moduleName": "copy-file",
+      "replacements": ["fs.promises.cp"]
+    },
+    "cp-file": {
+      "type": "module",
+      "moduleName": "cp-file",
+      "replacements": ["fs.promises.cp"]
     },
     "crc": {
       "type": "module",
