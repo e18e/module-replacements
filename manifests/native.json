@@ -1828,6 +1828,15 @@
         "compatKey": "api.SubtleCrypto"
       }
     },
+    "crypto.subtle.digest": {
+      "id": "crypto.subtle.digest",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/SubtleCrypto/digest"},
+      "webFeatureId": {
+        "featureId": "web-cryptography",
+        "compatKey": "api.SubtleCrypto.digest"
+      }
+    },
     "es-errors": {
       "id": "es-errors",
       "type": "removal",
@@ -3773,6 +3782,11 @@
       "type": "module",
       "moduleName": "setprototypeof",
       "replacements": ["Object.setPrototypeOf"]
+    },
+    "sha1": {
+      "type": "module",
+      "moduleName": "sha1",
+      "replacements": ["crypto.subtle.digest"]
     },
     "simple-concat": {
       "type": "module",
