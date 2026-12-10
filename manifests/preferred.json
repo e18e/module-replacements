@@ -216,6 +216,16 @@
       "replacements": ["cpx2"],
       "url": {"type": "e18e", "id": "cpx"}
     },
+    "create-hash": {
+      "type": "module",
+      "moduleName": "create-hash",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "create-hmac": {
       "type": "module",
       "moduleName": "create-hmac",
@@ -3308,6 +3318,15 @@
       },
       "url": {"type": "mdn", "id": "Web/API/Web_Crypto_API"}
     },
+    "crypto.createHash": {
+      "id": "crypto.createHash",
+      "type": "native",
+      "url": {
+        "type": "node",
+        "id": "api/crypto.html#cryptocreatehashalgorithm-options"
+      },
+      "nodeFeatureId": {"moduleName": "crypto", "exportName": "createHash"}
+    },
     "crypto.createHmac": {
       "id": "crypto.createHmac",
       "type": "native",
@@ -3325,6 +3344,15 @@
         "compatKey": "api.Crypto.randomUUID"
       },
       "url": {"type": "mdn", "id": "Web/API/Crypto/randomUUID"}
+    },
+    "crypto.subtle.digest": {
+      "id": "crypto.subtle.digest",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/SubtleCrypto/digest"},
+      "webFeatureId": {
+        "featureId": "web-cryptography",
+        "compatKey": "api.SubtleCrypto.digest"
+      }
     },
     "crypto.subtle.sign": {
       "id": "crypto.subtle.sign",
