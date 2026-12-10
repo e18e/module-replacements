@@ -678,6 +678,12 @@
       "replacements": ["fflate"],
       "url": {"type": "e18e", "id": "jszip"}
     },
+    "karma": {
+      "type": "module",
+      "moduleName": "karma",
+      "replacements": ["@web/test-runner", "vitest"],
+      "url": {"type": "e18e", "id": "karma"}
+    },
     "lodash": {
       "type": "module",
       "moduleName": "lodash",
@@ -3088,6 +3094,11 @@
       "id": "@vitest/istanbul-lib-instrument",
       "type": "documented",
       "replacementModule": "@vitest/istanbul-lib-instrument"
+    },
+    "@web/test-runner": {
+      "id": "@web/test-runner",
+      "type": "documented",
+      "replacementModule": "@web/test-runner"
     },
     "@xmldom/xmldom": {
       "id": "@xmldom/xmldom",
