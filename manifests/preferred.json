@@ -2342,6 +2342,12 @@
       "replacements": ["node:crypto"],
       "url": {"type": "e18e", "id": "md5"}
     },
+    "md5-hex": {
+      "type": "module",
+      "moduleName": "md5-hex",
+      "replacements": ["node:crypto"],
+      "url": {"type": "e18e", "id": "md5"}
+    },
     "meow": {
       "type": "module",
       "moduleName": "meow",
