@@ -1801,6 +1801,15 @@
         "compatKey": "javascript.classes.public_class_fields"
       }
     },
+    "crypto.createHash": {
+      "id": "crypto.createHash",
+      "type": "native",
+      "url": {
+        "type": "node",
+        "id": "api/crypto.html#cryptocreatehashalgorithm-options"
+      },
+      "nodeFeatureId": {"moduleName": "crypto", "exportName": "createHash"}
+    },
     "crypto.randomBytes": {
       "id": "crypto.randomBytes",
       "type": "native",
@@ -1826,6 +1835,15 @@
       "webFeatureId": {
         "featureId": "web-cryptography",
         "compatKey": "api.SubtleCrypto"
+      }
+    },
+    "crypto.subtle.digest": {
+      "id": "crypto.subtle.digest",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/SubtleCrypto/digest"},
+      "webFeatureId": {
+        "featureId": "web-cryptography",
+        "compatKey": "api.SubtleCrypto.digest"
       }
     },
     "es-errors": {
@@ -2630,6 +2648,16 @@
       "replacements": ["streamConsumers"],
       "url": {"type": "e18e", "id": "concat-stream"}
     },
+    "copy-file": {
+      "type": "module",
+      "moduleName": "copy-file",
+      "replacements": ["fs.promises.cp"]
+    },
+    "cp-file": {
+      "type": "module",
+      "moduleName": "cp-file",
+      "replacements": ["fs.promises.cp"]
+    },
     "crc": {
       "type": "module",
       "moduleName": "crc",
@@ -3054,6 +3082,11 @@
       "moduleName": "has-typed-arrays",
       "replacements": ["has-typed-arrays"]
     },
+    "hasha": {
+      "type": "module",
+      "moduleName": "hasha",
+      "replacements": ["crypto.createHash"]
+    },
     "hasown": {
       "type": "module",
       "moduleName": "hasown",
@@ -3421,8 +3454,7 @@
     "ncp": {
       "type": "module",
       "moduleName": "ncp",
-      "replacements": ["fs.promises.cp"],
-      "url": {"type": "e18e", "id": "ncp"}
+      "replacements": ["fs.promises.cp"]
     },
     "node-abort-controller": {
       "type": "module",
@@ -3579,6 +3611,11 @@
       "moduleName": "own-keys",
       "replacements": ["Reflect.ownKeys"]
     },
+    "p-any": {
+      "type": "module",
+      "moduleName": "p-any",
+      "replacements": ["Promise.any"]
+    },
     "p-defer": {
       "type": "module",
       "moduleName": "p-defer",
@@ -3593,6 +3630,11 @@
       "type": "module",
       "moduleName": "p-map-series",
       "replacements": ["Array.fromAsync"]
+    },
+    "p-reflect": {
+      "type": "module",
+      "moduleName": "p-reflect",
+      "replacements": ["Promise.allSettled"]
     },
     "p-try": {
       "type": "module",
@@ -3759,6 +3801,11 @@
       "type": "module",
       "moduleName": "setprototypeof",
       "replacements": ["Object.setPrototypeOf"]
+    },
+    "sha1": {
+      "type": "module",
+      "moduleName": "sha1",
+      "replacements": ["crypto.subtle.digest"]
     },
     "simple-concat": {
       "type": "module",
