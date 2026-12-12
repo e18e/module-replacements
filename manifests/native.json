@@ -3451,6 +3451,11 @@
       "moduleName": "native-promise-only",
       "replacements": ["Promise"]
     },
+    "ncp": {
+      "type": "module",
+      "moduleName": "ncp",
+      "replacements": ["fs.promises.cp"]
+    },
     "node-abort-controller": {
       "type": "module",
       "moduleName": "node-abort-controller",
