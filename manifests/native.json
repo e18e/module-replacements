@@ -2046,6 +2046,13 @@
         "id": "Web/JavaScript/Reference/Global_Objects/TypedArray"
       }
     },
+    "http.METHODS": {
+      "id": "http.METHODS",
+      "type": "native",
+      "description": "`http.METHODS` lists the methods in uppercase, so use `METHODS.map((method) => method.toLowerCase())` if you need the lowercase names.",
+      "url": {"type": "node", "id": "api/http.html#httpmethods"},
+      "nodeFeatureId": {"moduleName": "node:http", "exportName": "METHODS"}
+    },
     "http.STATUS_CODES": {
       "id": "http.STATUS_CODES",
       "type": "native",
@@ -3422,6 +3429,11 @@
       "type": "module",
       "moduleName": "max-safe-int",
       "replacements": ["Number.MAX_SAFE_INTEGER"]
+    },
+    "methods": {
+      "type": "module",
+      "moduleName": "methods",
+      "replacements": ["http.METHODS"]
     },
     "micromatch": {
       "type": "module",
