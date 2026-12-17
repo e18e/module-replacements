@@ -1088,6 +1088,11 @@
       "moduleName": "filter-obj",
       "replacements": ["snippet::object-filter"]
     },
+    "flatten": {
+      "type": "module",
+      "moduleName": "flatten",
+      "replacements": ["snippet::array-flatten"]
+    },
     "for-own": {
       "type": "module",
       "moduleName": "for-own",
