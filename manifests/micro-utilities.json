@@ -714,6 +714,12 @@
       "description": "You can use `Object.fromEntries` with `Object.entries` and `Array.prototype.map` to map an object's properties.",
       "example": "const objectMap = (obj, fn) => Object.fromEntries(Object.entries(obj).map(([k, v]) => fn(k, v)));"
     },
+    "snippet::object-pick": {
+      "id": "snippet::object-pick",
+      "type": "simple",
+      "description": "You can use `Object.fromEntries` with `Array.prototype.filter` and `Array.prototype.map` to pick specific keys from an object.",
+      "example": "const objectPick = (obj, keys) => Object.fromEntries(keys.filter((key) => key in obj).map((key) => [key, obj[key]]));"
+    },
     "snippet::object-reduce": {
       "id": "snippet::object-reduce",
       "type": "simple",
@@ -1652,6 +1658,11 @@
       "type": "module",
       "moduleName": "object.omit",
       "replacements": ["snippet::object-exclude"]
+    },
+    "object.pick": {
+      "type": "module",
+      "moduleName": "object.pick",
+      "replacements": ["snippet::object-pick"]
     },
     "object.reduce": {
       "type": "module",
