@@ -3949,6 +3949,11 @@
       "moduleName": "text-encoding",
       "replacements": ["EncodingAPI"]
     },
+    "text-encoding-utf-8": {
+      "type": "module",
+      "moduleName": "text-encoding-utf-8",
+      "replacements": ["EncodingAPI"]
+    },
     "thenify": {
       "type": "module",
       "moduleName": "thenify",
