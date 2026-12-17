@@ -840,6 +840,12 @@
       "description": "You can transform a string into an identifier (alphanumeric PascalCase) using `map` and a regular expression.",
       "example": "function toIdentifier(str) {\n  return str\n    .split(' ')\n    .map(t => t.charAt(0).toUpperCase() + t.slice(1))\n    .join('')\n    .replace(/[^ _0-9a-z]/gi, '')\n}"
     },
+    "snippet::trim-newlines": {
+      "id": "snippet::trim-newlines",
+      "type": "simple",
+      "description": "You can trim newlines from the start and end of a string using `String.prototype.replace`.",
+      "example": "// both ends\nstring.replace(/^[\\r\\n]+|[\\r\\n]+$/g, '')\n\n// only the start\nstring.replace(/^[\\r\\n]+/, '')\n\n// only the end\nstring.replace(/[\\r\\n]+$/, '')"
+    },
     "snippet::trim-repeated-characters": {
       "id": "snippet::trim-repeated-characters",
       "type": "simple",
@@ -1819,6 +1825,11 @@
       "type": "module",
       "moduleName": "toidentifier",
       "replacements": ["snippet::to-identifier"]
+    },
+    "trim-newlines": {
+      "type": "module",
+      "moduleName": "trim-newlines",
+      "replacements": ["snippet::trim-newlines"]
     },
     "trim-repeated": {
       "type": "module",
