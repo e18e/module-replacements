@@ -822,6 +822,12 @@
       "description": "You can check the first three bytes for the UTF-8 byte order mark (`EF BB BF`) and remove them with `slice`.",
       "example": "const stripBomBuffer = (bytes) =>\n  bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf ? bytes.slice(3) : bytes"
     },
+    "snippet::strip-final-newline": {
+      "id": "snippet::strip-final-newline",
+      "type": "simple",
+      "description": "You can remove one trailing newline (`\\n`, `\\r\\n` or `\\r`) using `String.prototype.replace`. For a buffer, check the last bytes and use `subarray`.",
+      "example": "string.replace(/\\r?\\n?$/, '')"
+    },
     "snippet::strip-surrounding-substring": {
       "id": "snippet::strip-surrounding-substring",
       "type": "simple",
@@ -1794,6 +1800,11 @@
       "type": "module",
       "moduleName": "strip-bom-string",
       "replacements": ["snippet::strip-bom"]
+    },
+    "strip-eof": {
+      "type": "module",
+      "moduleName": "strip-eof",
+      "replacements": ["snippet::strip-final-newline"]
     },
     "strip-outer": {
       "type": "module",
