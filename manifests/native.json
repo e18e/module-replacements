@@ -3358,6 +3358,11 @@
       "replacements": ["fs.promises.mkdir"],
       "url": {"type": "e18e", "id": "mkdirp"}
     },
+    "make-error": {
+      "type": "module",
+      "moduleName": "make-error",
+      "replacements": ["Error"]
+    },
     "math-intrinsics": {
       "type": "module",
       "moduleName": "math-intrinsics",
