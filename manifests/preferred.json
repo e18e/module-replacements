@@ -2628,6 +2628,12 @@
       "replacements": ["fs.promises.rm", "fs.promises.rmdir", "premove"],
       "url": {"type": "e18e", "id": "rimraf"}
     },
+    "ripemd160": {
+      "type": "module",
+      "moduleName": "ripemd160",
+      "replacements": ["crypto.createHash", "@noble/hashes"],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "rollup-plugin-babel": {
       "type": "module",
       "moduleName": "rollup-plugin-babel",
