@@ -2552,6 +2552,17 @@
       ],
       "url": {"type": "e18e", "id": "qs"}
     },
+    "querystringify": {
+      "type": "module",
+      "moduleName": "querystringify",
+      "replacements": [
+        "URLSearchParams",
+        "fast-querystring",
+        "picoquery",
+        "neoqs"
+      ],
+      "url": {"type": "e18e", "id": "qs"}
+    },
     "quick-temp": {
       "type": "module",
       "moduleName": "quick-temp",
