@@ -1944,6 +1944,15 @@
       "nodeFeatureId": {"moduleName": "node:fs", "exportName": "mkdir"},
       "url": {"type": "node", "id": "api/fs.html#fspromisesmkdirpath-options"}
     },
+    "fs.promises.readdir": {
+      "id": "fs.promises.readdir",
+      "type": "native",
+      "nodeFeatureId": {
+        "moduleName": "node:fs/promises",
+        "exportName": "readdir"
+      },
+      "url": {"type": "node", "id": "api/fs.html#fspromisesreaddirpath-options"}
+    },
     "fs.promises.rm": {
       "id": "fs.promises.rm",
       "type": "native",
@@ -3751,6 +3760,11 @@
       "type": "module",
       "moduleName": "randomfill",
       "replacements": ["crypto.randomFill"]
+    },
+    "recursive-readdir": {
+      "type": "module",
+      "moduleName": "recursive-readdir",
+      "replacements": ["fs.promises.readdir"]
     },
     "reflect.getprototypeof": {
       "type": "module",
