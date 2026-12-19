@@ -8,7 +8,7 @@ description: Modern alternatives to the rollup-plugin-json package for importing
 
 ## `@rollup/plugin-json`
 
-[`rollup-plugin-json`](https://github.com/rollup/rollup-plugin-json) is deprecated and no longer maintained. [`@rollup/plugin-json`](https://github.com/rollup/plugins/tree/master/packages/json) is its official successor, maintained by the Rollup team. It's still a default export and takes the same options.
+[`@rollup/plugin-json`](https://github.com/rollup/plugins/tree/master/packages/json) is the official successor to [`rollup-plugin-json`](https://github.com/rollup/rollup-plugin-json). It's still a default export and takes the same options, so only the import changes.
 
 Example:
 
