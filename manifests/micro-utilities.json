@@ -825,7 +825,7 @@
     "snippet::strip-final-newline": {
       "id": "snippet::strip-final-newline",
       "type": "simple",
-      "description": "You can remove one trailing newline (`\\n`, `\\r\\n` or `\\r`) using `String.prototype.replace`. For a buffer, check the last bytes and use `subarray`.",
+      "description": "You can remove one trailing newline (`\\n`, `\\r\\n` or `\\r`) using `String.prototype.replace`.",
       "example": "string.replace(/\\r?\\n?$/, '')"
     },
     "snippet::strip-surrounding-substring": {
