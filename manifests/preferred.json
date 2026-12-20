@@ -2669,6 +2669,12 @@
       "replacements": ["@rollup/plugin-commonjs"],
       "url": {"type": "e18e", "id": "rollup-plugin-commonjs"}
     },
+    "rollup-plugin-json": {
+      "type": "module",
+      "moduleName": "rollup-plugin-json",
+      "replacements": ["@rollup/plugin-json"],
+      "url": {"type": "e18e", "id": "rollup-plugin-json"}
+    },
     "rollup-plugin-node-resolve": {
       "type": "module",
       "moduleName": "rollup-plugin-node-resolve",
@@ -3102,6 +3108,11 @@
       "id": "@rollup/plugin-commonjs",
       "type": "documented",
       "replacementModule": "@rollup/plugin-commonjs"
+    },
+    "@rollup/plugin-json": {
+      "id": "@rollup/plugin-json",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-json"
     },
     "@rollup/plugin-node-resolve": {
       "id": "@rollup/plugin-node-resolve",
