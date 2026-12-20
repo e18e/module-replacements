@@ -768,6 +768,12 @@
       "description": "You can use `parse` from `node:path` and read its `root` property to get the root of a path.",
       "example": "import { parse } from 'node:path'\n\nconst pathRoot = (filepath) => parse(filepath).root"
     },
+    "snippet::posix-path": {
+      "id": "snippet::posix-path",
+      "type": "simple",
+      "description": "To get a path with forward slashes on every platform, you can replace the platform separator with `/`.",
+      "example": "import { sep } from 'node:path'\n\nconst ensurePosixPath = (filepath) => filepath.replaceAll(sep, '/')"
+    },
     "snippet::regexp-copy": {
       "id": "snippet::regexp-copy",
       "type": "simple",
@@ -1103,6 +1109,11 @@
       "type": "module",
       "moduleName": "english-days",
       "replacements": ["snippet::english-days"]
+    },
+    "ensure-posix-path": {
+      "type": "module",
+      "moduleName": "ensure-posix-path",
+      "replacements": ["snippet::posix-path"]
     },
     "err-code": {
       "type": "module",
