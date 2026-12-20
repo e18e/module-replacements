@@ -72,6 +72,12 @@
       "description": "You can use a simple function to assert a value or an expression.",
       "example": "function assert(val, msg) {\n  if (!val) throw new Error(msg)\n}"
     },
+    "snippet::assign-symbols": {
+      "id": "snippet::assign-symbols",
+      "type": "simple",
+      "description": "You can copy the enumerable own symbol keys of an object using `Object.getOwnPropertySymbols`. If you also want the string keys, `Object.assign` copies both.",
+      "example": "for (const key of Object.getOwnPropertySymbols(source)) {\n  if (Object.prototype.propertyIsEnumerable.call(source, key)) {\n    target[key] = source[key]\n  }\n}"
+    },
     "snippet::async-each": {
       "id": "snippet::async-each",
       "type": "simple",
@@ -969,6 +975,11 @@
       "type": "module",
       "moduleName": "as-array",
       "replacements": ["snippet::array-coerce"]
+    },
+    "assign-symbols": {
+      "type": "module",
+      "moduleName": "assign-symbols",
+      "replacements": ["snippet::assign-symbols"]
     },
     "async-each": {
       "type": "module",
