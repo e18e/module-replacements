@@ -3827,6 +3827,11 @@
       "moduleName": "repeating",
       "replacements": ["String.prototype.repeat"]
     },
+    "rsvp": {
+      "type": "module",
+      "moduleName": "rsvp",
+      "replacements": ["Promise"]
+    },
     "safe-buffer": {
       "type": "module",
       "moduleName": "safe-buffer",
