@@ -2446,6 +2446,12 @@
       "replacements": ["npm-run-all2", "concurrently", "wireit"],
       "url": {"type": "e18e", "id": "npm-run-all"}
     },
+    "nyc": {
+      "type": "module",
+      "moduleName": "nyc",
+      "replacements": ["c8"],
+      "url": {"type": "e18e", "id": "nyc"}
+    },
     "object-hash": {
       "type": "module",
       "moduleName": "object-hash",
@@ -3346,6 +3352,7 @@
       "type": "native",
       "url": "https://bun.com/docs/test"
     },
+    "c8": {"id": "c8", "type": "documented", "replacementModule": "c8"},
     "cac": {"id": "cac", "type": "documented", "replacementModule": "cac"},
     "cleye": {
       "id": "cleye",
