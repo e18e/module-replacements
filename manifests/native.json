@@ -4144,6 +4144,11 @@
       "type": "module",
       "moduleName": "xtend",
       "replacements": ["Object.assign"]
+    },
+    "zero-fill": {
+      "type": "module",
+      "moduleName": "zero-fill",
+      "replacements": ["String.prototype.padStart"]
     }
   }
 }
