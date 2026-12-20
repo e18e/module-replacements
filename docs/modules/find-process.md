@@ -16,3 +16,15 @@ import find from 'find-proc' // [!code ++]
 
 const list = await find('port', 80)
 ```
+
+## `tinyps`
+
+[`tinyps`](https://github.com/tinylibs/tinyps) also has no dependencies, and has a separate function for each kind of lookup.
+
+```ts
+import find from 'find-process' // [!code --]
+import { findProcessesByPort } from 'tinyps' // [!code ++]
+
+const list = await find('port', 80) // [!code --]
+const list = await findProcessesByPort(80) // [!code ++]
+```
