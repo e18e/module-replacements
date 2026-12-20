@@ -2699,6 +2699,16 @@
       "replacements": ["dset"],
       "url": {"type": "e18e", "id": "dot-prop"}
     },
+    "sha.js": {
+      "type": "module",
+      "moduleName": "sha.js",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "shortid": {
       "type": "module",
       "moduleName": "shortid",
