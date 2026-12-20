@@ -132,6 +132,12 @@
       "replacements": ["util.styleText", "picocolors", "ansis"],
       "url": {"type": "e18e", "id": "chalk"}
     },
+    "circular-json": {
+      "type": "module",
+      "moduleName": "circular-json",
+      "replacements": ["flatted"],
+      "url": {"type": "e18e", "id": "circular-json"}
+    },
     "classnames": {
       "type": "module",
       "moduleName": "classnames",
@@ -3548,6 +3554,11 @@
       "id": "find-proc",
       "type": "documented",
       "replacementModule": "find-proc"
+    },
+    "flatted": {
+      "id": "flatted",
+      "type": "documented",
+      "replacementModule": "flatted"
     },
     "fs": {
       "id": "fs",
