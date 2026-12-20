@@ -2364,6 +2364,12 @@
       "replacements": ["node:crypto"],
       "url": {"type": "e18e", "id": "md5"}
     },
+    "md5.js": {
+      "type": "module",
+      "moduleName": "md5.js",
+      "replacements": ["crypto.createHash", "@noble/hashes"],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "meow": {
       "type": "module",
       "moduleName": "meow",
