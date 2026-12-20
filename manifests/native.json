@@ -3702,6 +3702,11 @@
       "moduleName": "path-parse",
       "replacements": ["path.parse"]
     },
+    "performance-now": {
+      "type": "module",
+      "moduleName": "performance-now",
+      "replacements": ["performance"]
+    },
     "pify": {
       "type": "module",
       "moduleName": "pify",
