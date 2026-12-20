@@ -2693,6 +2693,12 @@
       "replacements": ["crypto.timingSafeEqual"],
       "url": {"type": "e18e", "id": "buffer-equal-constant-time"}
     },
+    "sane": {
+      "type": "module",
+      "moduleName": "sane",
+      "replacements": ["chokidar"],
+      "url": {"type": "e18e", "id": "sane"}
+    },
     "scmp": {
       "type": "module",
       "moduleName": "scmp",
@@ -3347,6 +3353,11 @@
       "url": "https://bun.com/docs/test"
     },
     "cac": {"id": "cac", "type": "documented", "replacementModule": "cac"},
+    "chokidar": {
+      "id": "chokidar",
+      "type": "documented",
+      "replacementModule": "chokidar"
+    },
     "cleye": {
       "id": "cleye",
       "type": "documented",
