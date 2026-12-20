@@ -1014,6 +1014,11 @@
       "moduleName": "bail",
       "replacements": ["snippet::bail"]
     },
+    "base64-arraybuffer": {
+      "type": "module",
+      "moduleName": "base64-arraybuffer",
+      "replacements": ["snippet::base64"]
+    },
     "base64-js": {
       "type": "module",
       "moduleName": "base64-js",
