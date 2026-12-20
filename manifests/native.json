@@ -4116,6 +4116,11 @@
       "moduleName": "user-home",
       "replacements": ["os.homedir"]
     },
+    "util-promisify": {
+      "type": "module",
+      "moduleName": "util-promisify",
+      "replacements": ["util.promisify"]
+    },
     "util.promisify": {
       "type": "module",
       "moduleName": "util.promisify",
