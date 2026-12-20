@@ -800,6 +800,15 @@
         "compatKey": "javascript.builtins.Function.name"
       }
     },
+    "IntersectionObserver": {
+      "id": "IntersectionObserver",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/IntersectionObserver"},
+      "webFeatureId": {
+        "featureId": "intersection-observer",
+        "compatKey": "api.IntersectionObserver"
+      }
+    },
     "Intl.DateTimeFormat": {
       "id": "Intl.DateTimeFormat",
       "type": "native",
@@ -3142,6 +3151,11 @@
       "moduleName": "inherits",
       "replacements": ["extends", "util.inherits"],
       "url": {"type": "e18e", "id": "inherits"}
+    },
+    "intersection-observer": {
+      "type": "module",
+      "moduleName": "intersection-observer",
+      "replacements": ["IntersectionObserver"]
     },
     "into-stream": {
       "type": "module",
