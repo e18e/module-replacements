@@ -483,8 +483,8 @@
     "snippet::is-port-required": {
       "id": "snippet::is-port-required",
       "type": "simple",
-      "description": "If you parse the address with `URL`, it already leaves out the default port for the protocol. Otherwise you can compare the port against the default ports.",
-      "example": "// URL drops the default port\nnew URL('http://example.com:80').port // ''\n\n// or check it yourself\nconst defaultPorts = { http: 80, https: 443, ws: 80, wss: 443, ftp: 21, gopher: 70 }\nconst isPortRequired = (port, protocol) => {\n  const scheme = protocol.split(':')[0]\n  port = Number(port)\n  if (!port || scheme === 'file') return false\n  return port !== defaultPorts[scheme]\n}"
+      "description": "You can compare the port against the default port for the protocol you're using. If you're building a URL, `URL` already leaves out the default port.",
+      "example": "// http / ws\nport !== 80\n// https / wss\nport !== 443\n\n// URL drops the default port\nnew URL('http://example.com:80').host // 'example.com'"
     },
     "snippet::is-posix-bracket": {
       "id": "snippet::is-posix-bracket",
