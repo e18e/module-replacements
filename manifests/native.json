@@ -2055,6 +2055,12 @@
         "id": "Web/JavaScript/Reference/Global_Objects/TypedArray"
       }
     },
+    "http.METHODS": {
+      "id": "http.METHODS",
+      "type": "native",
+      "url": {"type": "node", "id": "api/http.html#httpmethods"},
+      "nodeFeatureId": {"moduleName": "node:http", "exportName": "METHODS"}
+    },
     "http.STATUS_CODES": {
       "id": "http.STATUS_CODES",
       "type": "native",
@@ -3436,6 +3442,11 @@
       "type": "module",
       "moduleName": "max-safe-int",
       "replacements": ["Number.MAX_SAFE_INTEGER"]
+    },
+    "methods": {
+      "type": "module",
+      "moduleName": "methods",
+      "replacements": ["http.METHODS"]
     },
     "micromatch": {
       "type": "module",
