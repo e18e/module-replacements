@@ -480,6 +480,12 @@
       "description": "You can check the first eight bytes of a buffer against the PNG file signature to detect if it is a PNG image.",
       "example": "function isPng(buf) {\n  if (!buf || buf.length < 8) return false;\n  return buf[0] === 0x89 && buf[1] === 0x50\n    && buf[2] === 0x4e && buf[3] === 0x47\n    && buf[4] === 0x0d && buf[5] === 0x0a\n    && buf[6] === 0x1a && buf[7] === 0x0a;\n}"
     },
+    "snippet::is-port-required": {
+      "id": "snippet::is-port-required",
+      "type": "simple",
+      "description": "You can compare the port against the default port for the protocol you're using. If you're building a URL, `URL` already leaves out the default port.",
+      "example": "// http / ws\nport !== 80\n// https / wss\nport !== 443\n\n// URL drops the default port\nnew URL('http://example.com:80').host // 'example.com'"
+    },
     "snippet::is-posix-bracket": {
       "id": "snippet::is-posix-bracket",
       "type": "simple",
@@ -1729,6 +1735,11 @@
       "type": "module",
       "moduleName": "repeat-element",
       "replacements": ["snippet::array-filled-with"]
+    },
+    "requires-port": {
+      "type": "module",
+      "moduleName": "requires-port",
+      "replacements": ["snippet::is-port-required"]
     },
     "scoped-regex": {
       "type": "module",

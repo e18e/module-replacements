@@ -1944,6 +1944,15 @@
       "nodeFeatureId": {"moduleName": "node:fs", "exportName": "mkdir"},
       "url": {"type": "node", "id": "api/fs.html#fspromisesmkdirpath-options"}
     },
+    "fs.promises.readdir": {
+      "id": "fs.promises.readdir",
+      "type": "native",
+      "nodeFeatureId": {
+        "moduleName": "node:fs/promises",
+        "exportName": "readdir"
+      },
+      "url": {"type": "node", "id": "api/fs.html#fspromisesreaddirpath-options"}
+    },
     "fs.promises.rm": {
       "id": "fs.promises.rm",
       "type": "native",
@@ -2045,6 +2054,12 @@
         "type": "mdn",
         "id": "Web/JavaScript/Reference/Global_Objects/TypedArray"
       }
+    },
+    "http.METHODS": {
+      "id": "http.METHODS",
+      "type": "native",
+      "url": {"type": "node", "id": "api/http.html#httpmethods"},
+      "nodeFeatureId": {"moduleName": "node:http", "exportName": "METHODS"}
     },
     "http.STATUS_CODES": {
       "id": "http.STATUS_CODES",
@@ -2899,6 +2914,11 @@
       "moduleName": "fast-json-parse",
       "replacements": ["JSON"]
     },
+    "fast-text-encoding": {
+      "type": "module",
+      "moduleName": "fast-text-encoding",
+      "replacements": ["EncodingAPI"]
+    },
     "fetch-blob": {
       "type": "module",
       "moduleName": "fetch-blob",
@@ -3358,6 +3378,11 @@
       "replacements": ["fs.promises.mkdir"],
       "url": {"type": "e18e", "id": "mkdirp"}
     },
+    "make-error": {
+      "type": "module",
+      "moduleName": "make-error",
+      "replacements": ["Error"]
+    },
     "math-intrinsics": {
       "type": "module",
       "moduleName": "math-intrinsics",
@@ -3423,6 +3448,11 @@
       "moduleName": "max-safe-int",
       "replacements": ["Number.MAX_SAFE_INTEGER"]
     },
+    "methods": {
+      "type": "module",
+      "moduleName": "methods",
+      "replacements": ["http.METHODS"]
+    },
     "micromatch": {
       "type": "module",
       "moduleName": "micromatch",
@@ -3450,6 +3480,11 @@
       "type": "module",
       "moduleName": "native-promise-only",
       "replacements": ["Promise"]
+    },
+    "ncp": {
+      "type": "module",
+      "moduleName": "ncp",
+      "replacements": ["fs.promises.cp"]
     },
     "node-abort-controller": {
       "type": "module",
@@ -3751,6 +3786,11 @@
       "type": "module",
       "moduleName": "randomfill",
       "replacements": ["crypto.randomFill"]
+    },
+    "recursive-readdir": {
+      "type": "module",
+      "moduleName": "recursive-readdir",
+      "replacements": ["fs.promises.readdir"]
     },
     "reflect.getprototypeof": {
       "type": "module",
