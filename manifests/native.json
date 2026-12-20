@@ -2049,7 +2049,6 @@
     "http.METHODS": {
       "id": "http.METHODS",
       "type": "native",
-      "description": "`http.METHODS` lists the methods in uppercase, so use `METHODS.map((method) => method.toLowerCase())` if you need the lowercase names.",
       "url": {"type": "node", "id": "api/http.html#httpmethods"},
       "nodeFeatureId": {"moduleName": "node:http", "exportName": "METHODS"}
     },
