@@ -2136,6 +2136,12 @@
       "url": {"type": "node", "id": "api/path.html#pathparsepath"},
       "nodeFeatureId": {"moduleName": "path", "exportName": "parse"}
     },
+    "path.posix": {
+      "id": "path.posix",
+      "type": "native",
+      "url": {"type": "node", "id": "api/path.html#pathposix"},
+      "nodeFeatureId": {"moduleName": "path", "exportName": "posix"}
+    },
     "path.relative": {
       "id": "path.relative",
       "type": "native",
@@ -3701,6 +3707,11 @@
       "type": "module",
       "moduleName": "path-parse",
       "replacements": ["path.parse"]
+    },
+    "path-posix": {
+      "type": "module",
+      "moduleName": "path-posix",
+      "replacements": ["path.posix"]
     },
     "performance-now": {
       "type": "module",
