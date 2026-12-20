@@ -3989,6 +3989,11 @@
       "moduleName": "text-encoding",
       "replacements": ["EncodingAPI"]
     },
+    "text-encoding-utf-8": {
+      "type": "module",
+      "moduleName": "text-encoding-utf-8",
+      "replacements": ["EncodingAPI"]
+    },
     "thenify": {
       "type": "module",
       "moduleName": "thenify",
@@ -4120,6 +4125,11 @@
       "type": "module",
       "moduleName": "util-extend",
       "replacements": ["Object.assign"]
+    },
+    "util-promisify": {
+      "type": "module",
+      "moduleName": "util-promisify",
+      "replacements": ["util.promisify"]
     },
     "util.promisify": {
       "type": "module",

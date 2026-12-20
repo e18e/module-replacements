@@ -678,6 +678,12 @@
       "replacements": ["fflate"],
       "url": {"type": "e18e", "id": "jszip"}
     },
+    "karma": {
+      "type": "module",
+      "moduleName": "karma",
+      "replacements": ["@web/test-runner", "vitest"],
+      "url": {"type": "e18e", "id": "karma"}
+    },
     "lodash": {
       "type": "module",
       "moduleName": "lodash",
@@ -2552,6 +2558,17 @@
       ],
       "url": {"type": "e18e", "id": "qs"}
     },
+    "querystringify": {
+      "type": "module",
+      "moduleName": "querystringify",
+      "replacements": [
+        "URLSearchParams",
+        "fast-querystring",
+        "picoquery",
+        "neoqs"
+      ],
+      "url": {"type": "e18e", "id": "qs"}
+    },
     "quick-temp": {
       "type": "module",
       "moduleName": "quick-temp",
@@ -2628,6 +2645,12 @@
       "replacements": ["fs.promises.rm", "fs.promises.rmdir", "premove"],
       "url": {"type": "e18e", "id": "rimraf"}
     },
+    "ripemd160": {
+      "type": "module",
+      "moduleName": "ripemd160",
+      "replacements": ["crypto.createHash", "@noble/hashes"],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "rollup-plugin-babel": {
       "type": "module",
       "moduleName": "rollup-plugin-babel",
@@ -2687,6 +2710,16 @@
       "moduleName": "set-value",
       "replacements": ["dset"],
       "url": {"type": "e18e", "id": "dot-prop"}
+    },
+    "sha.js": {
+      "type": "module",
+      "moduleName": "sha.js",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "create-hash"}
     },
     "shortid": {
       "type": "module",
@@ -3088,6 +3121,11 @@
       "id": "@vitest/istanbul-lib-instrument",
       "type": "documented",
       "replacementModule": "@vitest/istanbul-lib-instrument"
+    },
+    "@web/test-runner": {
+      "id": "@web/test-runner",
+      "type": "documented",
+      "replacementModule": "@web/test-runner"
     },
     "@xmldom/xmldom": {
       "id": "@xmldom/xmldom",
