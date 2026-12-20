@@ -1464,6 +1464,18 @@
         "compatKey": "javascript.builtins.String.at"
       }
     },
+    "String.prototype.codePointAt": {
+      "id": "String.prototype.codePointAt",
+      "type": "native",
+      "url": {
+        "type": "mdn",
+        "id": "Web/JavaScript/Reference/Global_Objects/String/codePointAt"
+      },
+      "webFeatureId": {
+        "featureId": "string-codepoint",
+        "compatKey": "javascript.builtins.String.codePointAt"
+      }
+    },
     "String.prototype.endsWith": {
       "id": "String.prototype.endsWith",
       "type": "native",
@@ -2645,6 +2657,11 @@
       "type": "module",
       "moduleName": "clone-deep",
       "replacements": ["structuredClone"]
+    },
+    "code-point-at": {
+      "type": "module",
+      "moduleName": "code-point-at",
+      "replacements": ["String.prototype.codePointAt"]
     },
     "collection-map": {
       "type": "module",
