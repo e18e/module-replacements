@@ -4121,6 +4121,11 @@
       "moduleName": "user-home",
       "replacements": ["os.homedir"]
     },
+    "util-extend": {
+      "type": "module",
+      "moduleName": "util-extend",
+      "replacements": ["Object.assign"]
+    },
     "util-promisify": {
       "type": "module",
       "moduleName": "util-promisify",
