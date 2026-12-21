@@ -2646,6 +2646,11 @@
       "moduleName": "clone-deep",
       "replacements": ["structuredClone"]
     },
+    "code-point-at": {
+      "type": "module",
+      "moduleName": "code-point-at",
+      "replacements": ["String.prototype.codePointAt"]
+    },
     "collection-map": {
       "type": "module",
       "moduleName": "collection-map",
@@ -3147,6 +3152,11 @@
       "type": "module",
       "moduleName": "into-stream",
       "replacements": ["Readable.from"]
+    },
+    "is-absolute": {
+      "type": "module",
+      "moduleName": "is-absolute",
+      "replacements": ["path.isAbsolute"]
     },
     "is-arrayish": {
       "type": "module",
@@ -3686,6 +3696,11 @@
       "moduleName": "parseint",
       "replacements": ["parseInt"]
     },
+    "path-dirname": {
+      "type": "module",
+      "moduleName": "path-dirname",
+      "replacements": ["path.dirname"]
+    },
     "path-is-absolute": {
       "type": "module",
       "moduleName": "path-is-absolute",
@@ -3701,6 +3716,11 @@
       "type": "module",
       "moduleName": "path-parse",
       "replacements": ["path.parse"]
+    },
+    "path-posix": {
+      "type": "module",
+      "moduleName": "path-posix",
+      "replacements": ["path.posix"]
     },
     "performance-now": {
       "type": "module",
@@ -3826,6 +3846,16 @@
       "type": "module",
       "moduleName": "repeating",
       "replacements": ["String.prototype.repeat"]
+    },
+    "resize-observer-polyfill": {
+      "type": "module",
+      "moduleName": "resize-observer-polyfill",
+      "replacements": ["ResizeObserver"]
+    },
+    "rsvp": {
+      "type": "module",
+      "moduleName": "rsvp",
+      "replacements": ["Promise"]
     },
     "safe-buffer": {
       "type": "module",
