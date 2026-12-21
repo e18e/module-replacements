@@ -72,6 +72,12 @@
       "replacements": ["fetch", "ofetch", "ky"],
       "url": {"type": "e18e", "id": "fetch"}
     },
+    "babel-eslint": {
+      "type": "module",
+      "moduleName": "babel-eslint",
+      "replacements": ["@babel/eslint-parser"],
+      "url": {"type": "e18e", "id": "babel-eslint"}
+    },
     "bcrypt": {
       "type": "module",
       "moduleName": "bcrypt",
@@ -131,6 +137,12 @@
       "moduleName": "chalk",
       "replacements": ["util.styleText", "picocolors", "ansis"],
       "url": {"type": "e18e", "id": "chalk"}
+    },
+    "circular-json": {
+      "type": "module",
+      "moduleName": "circular-json",
+      "replacements": ["flatted"],
+      "url": {"type": "e18e", "id": "circular-json"}
     },
     "classnames": {
       "type": "module",
