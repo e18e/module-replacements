@@ -491,7 +491,7 @@
     "find-process": {
       "type": "module",
       "moduleName": "find-process",
-      "replacements": ["find-proc"],
+      "replacements": ["find-proc", "tinyps"],
       "url": {"type": "e18e", "id": "find-process"}
     },
     "find-up": {
