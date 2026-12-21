@@ -6,6 +6,12 @@
       "replacements": ["defu", "@fastify/deepmerge"],
       "url": {"type": "e18e", "id": "deep-merge"}
     },
+    "@better-auth/cli": {
+      "type": "module",
+      "moduleName": "@better-auth/cli",
+      "replacements": ["auth"],
+      "url": {"type": "e18e", "id": "better-auth-cli"}
+    },
     "@cypress/request": {
       "type": "module",
       "moduleName": "@cypress/request",
@@ -126,6 +132,12 @@
       "replacements": ["util.styleText", "picocolors", "ansis"],
       "url": {"type": "e18e", "id": "chalk"}
     },
+    "classnames": {
+      "type": "module",
+      "moduleName": "classnames",
+      "replacements": ["clsx"],
+      "url": {"type": "e18e", "id": "classnames"}
+    },
     "clean-webpack-plugin": {
       "type": "module",
       "moduleName": "clean-webpack-plugin",
@@ -168,12 +180,6 @@
       "replacements": ["util.styleText", "picocolors", "ansis"],
       "url": {"type": "e18e", "id": "chalk"}
     },
-    "concat-stream": {
-      "type": "module",
-      "moduleName": "concat-stream",
-      "replacements": ["node:stream"],
-      "url": {"type": "e18e", "id": "concat-stream"}
-    },
     "copy-paste": {
       "type": "module",
       "moduleName": "copy-paste",
@@ -210,6 +216,16 @@
       "replacements": ["cpx2"],
       "url": {"type": "e18e", "id": "cpx"}
     },
+    "create-hash": {
+      "type": "module",
+      "moduleName": "create-hash",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
     "create-hmac": {
       "type": "module",
       "moduleName": "create-hmac",
@@ -238,6 +254,12 @@
       "replacements": ["node:crypto", "crypto", "Bun.CryptoHasher"],
       "url": {"type": "e18e", "id": "crypto-js"}
     },
+    "css-loader": {
+      "type": "module",
+      "moduleName": "css-loader",
+      "replacements": ["webpack.experiments.css"],
+      "url": {"type": "e18e", "id": "css-loader"}
+    },
     "cwd": {
       "type": "module",
       "moduleName": "cwd",
@@ -261,6 +283,18 @@
       "moduleName": "deep-equal-json",
       "replacements": ["dequal", "util.isDeepStrictEqual", "Bun.deepEquals"],
       "url": {"type": "e18e", "id": "deep-equal"}
+    },
+    "deep-extend": {
+      "type": "module",
+      "moduleName": "deep-extend",
+      "replacements": ["defu", "@fastify/deepmerge"],
+      "url": {"type": "e18e", "id": "deep-merge"}
+    },
+    "deepmerge": {
+      "type": "module",
+      "moduleName": "deepmerge",
+      "replacements": ["defu", "@fastify/deepmerge"],
+      "url": {"type": "e18e", "id": "deep-merge"}
     },
     "depcheck": {
       "type": "module",
@@ -334,6 +368,12 @@
       "replacements": ["eslint-plugin-import-x", "oxlint"],
       "url": {"type": "e18e", "id": "eslint-plugin-import"}
     },
+    "eslint-plugin-jsx-a11y": {
+      "type": "module",
+      "moduleName": "eslint-plugin-jsx-a11y",
+      "replacements": ["eslint-plugin-jsx-a11y-x", "oxlint"],
+      "url": {"type": "e18e", "id": "eslint-plugin-jsx-a11y"}
+    },
     "eslint-plugin-node": {
       "type": "module",
       "moduleName": "eslint-plugin-node",
@@ -406,6 +446,24 @@
       "replacements": ["lucide"],
       "url": {"type": "e18e", "id": "feather"}
     },
+    "feathers-hooks-common": {
+      "type": "module",
+      "moduleName": "feathers-hooks-common",
+      "replacements": ["feathers-utils"],
+      "url": {"type": "e18e", "id": "feathers-hooks-common"}
+    },
+    "fft-js": {
+      "type": "module",
+      "moduleName": "fft-js",
+      "replacements": ["fft.js"],
+      "url": {"type": "e18e", "id": "fftjs"}
+    },
+    "fftjs": {
+      "type": "module",
+      "moduleName": "fftjs",
+      "replacements": ["fft.js"],
+      "url": {"type": "e18e", "id": "fftjs"}
+    },
     "find-cache-dir": {
       "type": "module",
       "moduleName": "find-cache-dir",
@@ -429,6 +487,12 @@
       "moduleName": "find-pkg",
       "replacements": ["empathic"],
       "url": {"type": "e18e", "id": "find-pkg"}
+    },
+    "find-process": {
+      "type": "module",
+      "moduleName": "find-process",
+      "replacements": ["find-proc"],
+      "url": {"type": "e18e", "id": "find-process"}
     },
     "find-up": {
       "type": "module",
@@ -536,11 +600,11 @@
       "replacements": ["empathic"],
       "url": {"type": "e18e", "id": "has-yarn"}
     },
-    "html-minifier": {
+    "html-webpack-plugin": {
       "type": "module",
-      "moduleName": "html-minifier",
-      "replacements": ["html-minifier-next"],
-      "url": {"type": "e18e", "id": "html-minifier"}
+      "moduleName": "html-webpack-plugin",
+      "replacements": ["webpack.output.html"],
+      "url": {"type": "e18e", "id": "html-webpack-plugin"}
     },
     "http-proxy": {
       "type": "module",
@@ -572,6 +636,18 @@
       "replacements": ["fetch", "ofetch", "ky"],
       "url": {"type": "e18e", "id": "fetch"}
     },
+    "istanbul-lib-coverage": {
+      "type": "module",
+      "moduleName": "istanbul-lib-coverage",
+      "replacements": ["@vitest/istanbul-lib-coverage"],
+      "url": {"type": "e18e", "id": "istanbul-lib-coverage"}
+    },
+    "istanbul-lib-instrument": {
+      "type": "module",
+      "moduleName": "istanbul-lib-instrument",
+      "replacements": ["@vitest/istanbul-lib-instrument"],
+      "url": {"type": "e18e", "id": "istanbul-lib-instrument"}
+    },
     "jquery": {
       "type": "module",
       "moduleName": "jquery",
@@ -596,10 +672,22 @@
       "replacements": ["jsx-ast-utils-x"],
       "url": {"type": "e18e", "id": "jsx-ast-utils"}
     },
+    "jszip": {
+      "type": "module",
+      "moduleName": "jszip",
+      "replacements": ["fflate"],
+      "url": {"type": "e18e", "id": "jszip"}
+    },
+    "karma": {
+      "type": "module",
+      "moduleName": "karma",
+      "replacements": ["@web/test-runner", "vitest"],
+      "url": {"type": "e18e", "id": "karma"}
+    },
     "lodash": {
       "type": "module",
       "moduleName": "lodash",
-      "replacements": ["lodash-underscore", "es-toolkit"],
+      "replacements": ["lodash-underscore", "es-toolkit", "remeda"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
     "lodash-amd": {
@@ -617,7 +705,7 @@
     "lodash-es": {
       "type": "module",
       "moduleName": "lodash-es",
-      "replacements": ["lodash-underscore", "es-toolkit"],
+      "replacements": ["lodash-underscore", "es-toolkit", "remeda"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
     "lodash-fp": {
@@ -1226,12 +1314,6 @@
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
-    "lodash.isarraybuffer": {
-      "type": "module",
-      "moduleName": "lodash.isarraybuffer",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
     "lodash.isarraylike": {
       "type": "module",
       "moduleName": "lodash.isarraylike",
@@ -1241,12 +1323,6 @@
     "lodash.isarraylikeobject": {
       "type": "module",
       "moduleName": "lodash.isarraylikeobject",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.isdate": {
-      "type": "module",
-      "moduleName": "lodash.isdate",
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
@@ -1280,12 +1356,6 @@
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
-    "lodash.ismap": {
-      "type": "module",
-      "moduleName": "lodash.ismap",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
     "lodash.ismatch": {
       "type": "module",
       "moduleName": "lodash.ismatch",
@@ -1304,45 +1374,9 @@
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
-    "lodash.isnil": {
-      "type": "module",
-      "moduleName": "lodash.isnil",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
     "lodash.isobjectlike": {
       "type": "module",
       "moduleName": "lodash.isobjectlike",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.issafeinteger": {
-      "type": "module",
-      "moduleName": "lodash.issafeinteger",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.isset": {
-      "type": "module",
-      "moduleName": "lodash.isset",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.istypedarray": {
-      "type": "module",
-      "moduleName": "lodash.istypedarray",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.isweakmap": {
-      "type": "module",
-      "moduleName": "lodash.isweakmap",
-      "replacements": ["lodash-underscore", "es-toolkit"],
-      "url": {"type": "e18e", "id": "lodash-underscore"}
-    },
-    "lodash.isweakset": {
-      "type": "module",
-      "moduleName": "lodash.isweakset",
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
@@ -2306,11 +2340,11 @@
       "replacements": ["lodash-underscore", "es-toolkit"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
     },
-    "make-dir": {
+    "lru-cache": {
       "type": "module",
-      "moduleName": "make-dir",
-      "replacements": ["fs.promises.mkdir"],
-      "url": {"type": "e18e", "id": "mkdirp"}
+      "moduleName": "lru-cache",
+      "replacements": ["tiny-lru", "quick-lru"],
+      "url": {"type": "e18e", "id": "lru-cache"}
     },
     "materialize-css": {
       "type": "module",
@@ -2323,6 +2357,18 @@
       "moduleName": "md5",
       "replacements": ["node:crypto"],
       "url": {"type": "e18e", "id": "md5"}
+    },
+    "md5-hex": {
+      "type": "module",
+      "moduleName": "md5-hex",
+      "replacements": ["node:crypto"],
+      "url": {"type": "e18e", "id": "md5"}
+    },
+    "md5.js": {
+      "type": "module",
+      "moduleName": "md5.js",
+      "replacements": ["crypto.createHash", "@noble/hashes"],
+      "url": {"type": "e18e", "id": "create-hash"}
     },
     "meow": {
       "type": "module",
@@ -2347,12 +2393,6 @@
       "moduleName": "mississippi",
       "replacements": ["node:stream"],
       "url": {"type": "e18e", "id": "mississippi"}
-    },
-    "mkdirp": {
-      "type": "module",
-      "moduleName": "mkdirp",
-      "replacements": ["fs.promises.mkdir"],
-      "url": {"type": "e18e", "id": "mkdirp"}
     },
     "mktemp": {
       "type": "module",
@@ -2436,6 +2476,12 @@
       "replacements": ["empathic", "pkg-types"],
       "url": {"type": "e18e", "id": "find-up"}
     },
+    "pako": {
+      "type": "module",
+      "moduleName": "pako",
+      "replacements": ["fflate", "node:zlib", "CompressionStream"],
+      "url": {"type": "e18e", "id": "pako"}
+    },
     "path-exists": {
       "type": "module",
       "moduleName": "path-exists",
@@ -2478,6 +2524,18 @@
       "replacements": ["package-manager-detector"],
       "url": {"type": "e18e", "id": "detect-package-manager"}
     },
+    "prop-types": {
+      "type": "module",
+      "moduleName": "prop-types",
+      "replacements": ["typescript"],
+      "url": {"type": "e18e", "id": "prop-types"}
+    },
+    "protractor": {
+      "type": "module",
+      "moduleName": "protractor",
+      "replacements": ["@playwright/test", "webdriverio"],
+      "url": {"type": "e18e", "id": "protractor"}
+    },
     "q": {
       "type": "module",
       "moduleName": "q",
@@ -2505,6 +2563,27 @@
         "neoqs"
       ],
       "url": {"type": "e18e", "id": "qs"}
+    },
+    "querystringify": {
+      "type": "module",
+      "moduleName": "querystringify",
+      "replacements": [
+        "URLSearchParams",
+        "fast-querystring",
+        "picoquery",
+        "neoqs"
+      ],
+      "url": {"type": "e18e", "id": "qs"}
+    },
+    "quick-temp": {
+      "type": "module",
+      "moduleName": "quick-temp",
+      "replacements": [
+        "fs.promises.mkdtempDisposable",
+        "fs.promises.mkdtemp",
+        "Deno.makeTempDir"
+      ],
+      "url": {"type": "e18e", "id": "tempy"}
     },
     "randomatic": {
       "type": "module",
@@ -2572,6 +2651,42 @@
       "replacements": ["fs.promises.rm", "fs.promises.rmdir", "premove"],
       "url": {"type": "e18e", "id": "rimraf"}
     },
+    "ripemd160": {
+      "type": "module",
+      "moduleName": "ripemd160",
+      "replacements": ["crypto.createHash", "@noble/hashes"],
+      "url": {"type": "e18e", "id": "create-hash"}
+    },
+    "rollup-plugin-babel": {
+      "type": "module",
+      "moduleName": "rollup-plugin-babel",
+      "replacements": ["@rollup/plugin-babel"],
+      "url": {"type": "e18e", "id": "rollup-plugin-babel"}
+    },
+    "rollup-plugin-commonjs": {
+      "type": "module",
+      "moduleName": "rollup-plugin-commonjs",
+      "replacements": ["@rollup/plugin-commonjs"],
+      "url": {"type": "e18e", "id": "rollup-plugin-commonjs"}
+    },
+    "rollup-plugin-json": {
+      "type": "module",
+      "moduleName": "rollup-plugin-json",
+      "replacements": ["@rollup/plugin-json"],
+      "url": {"type": "e18e", "id": "rollup-plugin-json"}
+    },
+    "rollup-plugin-node-resolve": {
+      "type": "module",
+      "moduleName": "rollup-plugin-node-resolve",
+      "replacements": ["@rollup/plugin-node-resolve"],
+      "url": {"type": "e18e", "id": "rollup-plugin-node-resolve"}
+    },
+    "rollup-plugin-terser": {
+      "type": "module",
+      "moduleName": "rollup-plugin-terser",
+      "replacements": ["@rollup/plugin-terser"],
+      "url": {"type": "e18e", "id": "rollup-plugin-terser"}
+    },
     "safe-compare": {
       "type": "module",
       "moduleName": "safe-compare",
@@ -2607,6 +2722,16 @@
       "moduleName": "set-value",
       "replacements": ["dset"],
       "url": {"type": "e18e", "id": "dot-prop"}
+    },
+    "sha.js": {
+      "type": "module",
+      "moduleName": "sha.js",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "create-hash"}
     },
     "shortid": {
       "type": "module",
@@ -2665,6 +2790,12 @@
       "moduleName": "strip-ansi",
       "replacements": ["util.stripVTControlCharacters", "Bun.stripANSI"],
       "url": {"type": "e18e", "id": "strip-ansi"}
+    },
+    "tar": {
+      "type": "module",
+      "moduleName": "tar",
+      "replacements": ["modern-tar"],
+      "url": {"type": "e18e", "id": "tar-fs"}
     },
     "tar-fs": {
       "type": "module",
@@ -2795,8 +2926,14 @@
     "underscore": {
       "type": "module",
       "moduleName": "underscore",
-      "replacements": ["lodash-underscore", "es-toolkit"],
+      "replacements": ["lodash-underscore", "es-toolkit", "remeda"],
       "url": {"type": "e18e", "id": "lodash-underscore"}
+    },
+    "unfetch": {
+      "type": "module",
+      "moduleName": "unfetch",
+      "replacements": ["fetch", "ofetch", "ky"],
+      "url": {"type": "e18e", "id": "fetch"}
     },
     "universal-deep-strict-equal": {
       "type": "module",
@@ -2833,6 +2970,12 @@
       "moduleName": "vue3-markdown-it",
       "replacements": ["vue-markdown-render"],
       "url": {"type": "e18e", "id": "vue3-markdown-it"}
+    },
+    "wait-for-expect": {
+      "type": "module",
+      "moduleName": "wait-for-expect",
+      "replacements": ["node:test", "vitest"],
+      "url": {"type": "e18e", "id": "wait-for-expect"}
     },
     "wellknown": {
       "type": "module",
@@ -2951,10 +3094,55 @@
       "type": "documented",
       "replacementModule": "@placemarkio/tokml"
     },
+    "@playwright/test": {
+      "id": "@playwright/test",
+      "type": "documented",
+      "replacementModule": "@playwright/test"
+    },
+    "@rollup/plugin-babel": {
+      "id": "@rollup/plugin-babel",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-babel"
+    },
+    "@rollup/plugin-commonjs": {
+      "id": "@rollup/plugin-commonjs",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-commonjs"
+    },
+    "@rollup/plugin-json": {
+      "id": "@rollup/plugin-json",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-json"
+    },
+    "@rollup/plugin-node-resolve": {
+      "id": "@rollup/plugin-node-resolve",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-node-resolve"
+    },
+    "@rollup/plugin-terser": {
+      "id": "@rollup/plugin-terser",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-terser"
+    },
     "@vitest/eslint-plugin": {
       "id": "@vitest/eslint-plugin",
       "type": "documented",
       "replacementModule": "@vitest/eslint-plugin"
+    },
+    "@vitest/istanbul-lib-coverage": {
+      "id": "@vitest/istanbul-lib-coverage",
+      "type": "documented",
+      "replacementModule": "@vitest/istanbul-lib-coverage"
+    },
+    "@vitest/istanbul-lib-instrument": {
+      "id": "@vitest/istanbul-lib-instrument",
+      "type": "documented",
+      "replacementModule": "@vitest/istanbul-lib-instrument"
+    },
+    "@web/test-runner": {
+      "id": "@web/test-runner",
+      "type": "documented",
+      "replacementModule": "@web/test-runner"
     },
     "@xmldom/xmldom": {
       "id": "@xmldom/xmldom",
@@ -3034,6 +3222,15 @@
         "compatKey": "api.Clipboard"
       },
       "url": {"type": "mdn", "id": "Web/API/Clipboard_API"}
+    },
+    "CompressionStream": {
+      "id": "CompressionStream",
+      "type": "native",
+      "webFeatureId": {
+        "featureId": "compression-streams",
+        "compatKey": "api.CompressionStream"
+      },
+      "url": {"type": "mdn", "id": "Web/API/Compression_Streams_API"}
     },
     "Date": {
       "id": "Date",
@@ -3119,6 +3316,7 @@
       "type": "documented",
       "replacementModule": "ansis"
     },
+    "auth": {"id": "auth", "type": "documented", "replacementModule": "auth"},
     "bcryptjs": {
       "id": "bcryptjs",
       "type": "documented",
@@ -3154,6 +3352,7 @@
       "type": "documented",
       "replacementModule": "cleye"
     },
+    "clsx": {"id": "clsx", "type": "documented", "replacementModule": "clsx"},
     "color": {
       "id": "color",
       "type": "documented",
@@ -3174,6 +3373,15 @@
       },
       "url": {"type": "mdn", "id": "Web/API/Web_Crypto_API"}
     },
+    "crypto.createHash": {
+      "id": "crypto.createHash",
+      "type": "native",
+      "url": {
+        "type": "node",
+        "id": "api/crypto.html#cryptocreatehashalgorithm-options"
+      },
+      "nodeFeatureId": {"moduleName": "crypto", "exportName": "createHash"}
+    },
     "crypto.createHmac": {
       "id": "crypto.createHmac",
       "type": "native",
@@ -3191,6 +3399,15 @@
         "compatKey": "api.Crypto.randomUUID"
       },
       "url": {"type": "mdn", "id": "Web/API/Crypto/randomUUID"}
+    },
+    "crypto.subtle.digest": {
+      "id": "crypto.subtle.digest",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/SubtleCrypto/digest"},
+      "webFeatureId": {
+        "featureId": "web-cryptography",
+        "compatKey": "api.SubtleCrypto.digest"
+      }
     },
     "crypto.subtle.sign": {
       "id": "crypto.subtle.sign",
@@ -3265,6 +3482,11 @@
       "type": "documented",
       "replacementModule": "eslint-plugin-import-x"
     },
+    "eslint-plugin-jsx-a11y-x": {
+      "id": "eslint-plugin-jsx-a11y-x",
+      "type": "documented",
+      "replacementModule": "eslint-plugin-jsx-a11y-x"
+    },
     "eslint-plugin-n": {
       "id": "eslint-plugin-n",
       "type": "documented",
@@ -3301,11 +3523,31 @@
       "replacementModule": "fast-wrap-ansi"
     },
     "fdir": {"id": "fdir", "type": "documented", "replacementModule": "fdir"},
+    "feathers-utils": {
+      "id": "feathers-utils",
+      "type": "documented",
+      "replacementModule": "feathers-utils"
+    },
     "fetch": {
       "id": "fetch",
       "type": "native",
       "webFeatureId": {"featureId": "fetch", "compatKey": "api.fetch"},
       "url": {"type": "mdn", "id": "Web/API/Fetch_API"}
+    },
+    "fflate": {
+      "id": "fflate",
+      "type": "documented",
+      "replacementModule": "fflate"
+    },
+    "fft.js": {
+      "id": "fft.js",
+      "type": "documented",
+      "replacementModule": "fft.js"
+    },
+    "find-proc": {
+      "id": "find-proc",
+      "type": "documented",
+      "replacementModule": "find-proc"
     },
     "fs": {
       "id": "fs",
@@ -3333,12 +3575,6 @@
       "type": "native",
       "nodeFeatureId": {"moduleName": "node:fs", "exportName": "glob"},
       "url": {"type": "node", "id": "api/fs.html#fspromisesglobpattern-options"}
-    },
-    "fs.promises.mkdir": {
-      "id": "fs.promises.mkdir",
-      "type": "native",
-      "nodeFeatureId": {"moduleName": "node:fs", "exportName": "mkdir"},
-      "url": {"type": "node", "id": "api/fs.html#fspromisesmkdirpath-options"}
     },
     "fs.promises.mkdtemp": {
       "id": "fs.promises.mkdtemp",
@@ -3391,11 +3627,6 @@
     },
     "h3": {"id": "h3", "type": "documented", "replacementModule": "h3"},
     "hono": {"id": "hono", "type": "documented", "replacementModule": "hono"},
-    "html-minifier-next": {
-      "id": "html-minifier-next",
-      "type": "documented",
-      "replacementModule": "html-minifier-next"
-    },
     "http-proxy-3": {
       "id": "http-proxy-3",
       "type": "documented",
@@ -3540,6 +3771,12 @@
       "nodeFeatureId": {"moduleName": "test"},
       "url": {"type": "node", "id": "api/test.html"}
     },
+    "node:zlib": {
+      "id": "node:zlib",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:zlib"},
+      "url": {"type": "node", "id": "api/zlib.html"}
+    },
     "npm-check": {
       "id": "npm-check",
       "type": "removal",
@@ -3605,7 +3842,16 @@
     "process.loadEnvFile": {
       "id": "process.loadEnvFile",
       "type": "native",
+      "nodeFeatureId": {
+        "moduleName": "node:process",
+        "exportName": "loadEnvFile"
+      },
       "url": {"type": "node", "id": "api/process.html#processloadenvfilepath"}
+    },
+    "quick-lru": {
+      "id": "quick-lru",
+      "type": "documented",
+      "replacementModule": "quick-lru"
     },
     "react-helmet-async": {
       "id": "react-helmet-async",
@@ -3628,6 +3874,11 @@
         "type": "node",
         "id": "api/readline.html#readlinecreateinterfaceoptions"
       }
+    },
+    "remeda": {
+      "id": "remeda",
+      "type": "documented",
+      "replacementModule": "remeda"
     },
     "rollup-plugin-visualizer": {
       "id": "rollup-plugin-visualizer",
@@ -3674,15 +3925,16 @@
       },
       "url": {"type": "mdn", "id": "Web/API/Window/structuredClone"}
     },
-    "taze": {
-      "id": "taze",
-      "type": "documented",
-      "replacementModule": "taze"
-    },
+    "taze": {"id": "taze", "type": "documented", "replacementModule": "taze"},
     "tiny-invariant": {
       "id": "tiny-invariant",
       "type": "documented",
       "replacementModule": "tiny-invariant"
+    },
+    "tiny-lru": {
+      "id": "tiny-lru",
+      "type": "documented",
+      "replacementModule": "tiny-lru"
     },
     "tiny-open": {
       "id": "tiny-open",
@@ -3813,13 +4065,28 @@
       "type": "documented",
       "replacementModule": "vue-markdown-render"
     },
+    "webdriverio": {
+      "id": "webdriverio",
+      "type": "documented",
+      "replacementModule": "webdriverio"
+    },
     "webpack-bundle-analyzer": {
       "id": "webpack-bundle-analyzer",
       "type": "documented",
       "replacementModule": "webpack-bundle-analyzer"
     },
+    "webpack.experiments.css": {
+      "id": "webpack.experiments.css",
+      "type": "documented",
+      "replacementModule": "webpack"
+    },
     "webpack.output.clean": {
       "id": "webpack.output.clean",
+      "type": "documented",
+      "replacementModule": "webpack"
+    },
+    "webpack.output.html": {
+      "id": "webpack.output.html",
       "type": "documented",
       "replacementModule": "webpack"
     },
