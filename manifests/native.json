@@ -72,6 +72,11 @@
         "compatKey": "javascript.builtins.TypedArray.slice"
       }
     },
+    "--enable-source-maps": {
+      "id": "--enable-source-maps",
+      "type": "native",
+      "url": {"type": "node", "id": "api/cli.html#--enable-source-maps"}
+    },
     "AbortController": {
       "id": "AbortController",
       "type": "native",
@@ -79,6 +84,15 @@
       "webFeatureId": {
         "featureId": "aborting",
         "compatKey": "api.AbortController.AbortController"
+      }
+    },
+    "AbortSignal.timeout": {
+      "id": "AbortSignal.timeout",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/AbortSignal/timeout_static"},
+      "webFeatureId": {
+        "featureId": "abortsignal-timeout",
+        "compatKey": "api.AbortSignal.timeout_static"
       }
     },
     "AggregateError": {
@@ -103,6 +117,18 @@
       "webFeatureId": {
         "featureId": "array-from",
         "compatKey": "javascript.builtins.Array.from"
+      }
+    },
+    "Array.fromAsync": {
+      "id": "Array.fromAsync",
+      "type": "native",
+      "url": {
+        "type": "mdn",
+        "id": "Web/JavaScript/Reference/Global_Objects/Array/fromAsync"
+      },
+      "webFeatureId": {
+        "featureId": "array-fromasync",
+        "compatKey": "javascript.builtins.Array.fromAsync"
       }
     },
     "Array.isArray": {
@@ -549,6 +575,12 @@
         "compatKey": "javascript.builtins.BigInt"
       }
     },
+    "Blob": {
+      "id": "Blob",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/Blob"},
+      "webFeatureId": {"featureId": "file", "compatKey": "api.Blob"}
+    },
     "Buffer.alloc": {
       "id": "Buffer.alloc",
       "type": "native",
@@ -672,6 +704,15 @@
         "compatKey": "javascript.builtins.Date.now"
       }
     },
+    "EncodingAPI": {
+      "id": "EncodingAPI",
+      "type": "native",
+      "webFeatureId": {
+        "featureId": "text-encoding",
+        "compatKey": "api.TextEncoder"
+      },
+      "url": {"type": "mdn", "id": "Web/API/Encoding_API"}
+    },
     "Error": {
       "id": "Error",
       "type": "native",
@@ -723,6 +764,18 @@
       "url": {"type": "mdn", "id": "Web/API/EventTarget"},
       "webFeatureId": {"featureId": "events", "compatKey": "api.EventTarget"}
     },
+    "File": {
+      "id": "File",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/File"},
+      "webFeatureId": {"featureId": "file", "compatKey": "api.File"}
+    },
+    "FormData": {
+      "id": "FormData",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/FormData"},
+      "webFeatureId": {"featureId": "xhr", "compatKey": "api.FormData"}
+    },
     "Function.prototype.bind": {
       "id": "Function.prototype.bind",
       "type": "native",
@@ -757,6 +810,18 @@
       "webFeatureId": {
         "featureId": "intl",
         "compatKey": "javascript.builtins.Intl.DateTimeFormat.DateTimeFormat"
+      }
+    },
+    "Intl.DateTimeFormat.prototype.resolvedOptions": {
+      "id": "Intl.DateTimeFormat.prototype.resolvedOptions",
+      "type": "native",
+      "url": {
+        "type": "mdn",
+        "id": "Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions"
+      },
+      "webFeatureId": {
+        "featureId": "intl",
+        "compatKey": "javascript.builtins.Intl.DateTimeFormat.resolvedOptions"
       }
     },
     "Iterator": {
@@ -1321,6 +1386,12 @@
       "nodeFeatureId": {"moduleName": "node:stream", "exportName": "Readable"},
       "url": {"type": "node", "id": "api/stream.html#readablereadsize"}
     },
+    "Readable.unpipe": {
+      "id": "Readable.unpipe",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:stream", "exportName": "Readable"},
+      "url": {"type": "node", "id": "api/stream.html#readableunpipedestination"}
+    },
     "Reflect.getPrototypeOf": {
       "id": "Reflect.getPrototypeOf",
       "type": "native",
@@ -1695,10 +1766,7 @@
     "await": {
       "id": "await",
       "type": "native",
-      "url": {
-        "type": "mdn",
-        "id": "Web/JavaScript/Reference/Operators/await"
-      },
+      "url": {"type": "mdn", "id": "Web/JavaScript/Reference/Operators/await"},
       "webFeatureId": {
         "featureId": "async-await",
         "compatKey": "javascript.operators.await"
@@ -1712,6 +1780,35 @@
         "featureId": "base64encodedecode",
         "compatKey": "api.btoa"
       }
+    },
+    "buffer.isUtf8": {
+      "id": "buffer.isUtf8",
+      "type": "native",
+      "description": "Checks whether a buffer, typed array or array buffer contains valid UTF-8, including control characters such as NUL and ESC.",
+      "url": {"type": "node", "id": "api/buffer.html#bufferisutf8input"},
+      "nodeFeatureId": {"moduleName": "node:buffer", "exportName": "isUtf8"}
+    },
+    "class_field_arrow_functions": {
+      "id": "class_field_arrow_functions",
+      "type": "native",
+      "description": "Class fields with arrow functions bind a method to its instance without any constructor work, at the cost of the method no longer living on the prototype",
+      "url": {
+        "type": "mdn",
+        "id": "Web/JavaScript/Reference/Functions/Arrow_functions"
+      },
+      "webFeatureId": {
+        "featureId": "class-syntax",
+        "compatKey": "javascript.classes.public_class_fields"
+      }
+    },
+    "crypto.createHash": {
+      "id": "crypto.createHash",
+      "type": "native",
+      "url": {
+        "type": "node",
+        "id": "api/crypto.html#cryptocreatehashalgorithm-options"
+      },
+      "nodeFeatureId": {"moduleName": "crypto", "exportName": "createHash"}
     },
     "crypto.randomBytes": {
       "id": "crypto.randomBytes",
@@ -1738,6 +1835,15 @@
       "webFeatureId": {
         "featureId": "web-cryptography",
         "compatKey": "api.SubtleCrypto"
+      }
+    },
+    "crypto.subtle.digest": {
+      "id": "crypto.subtle.digest",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/SubtleCrypto/digest"},
+      "webFeatureId": {
+        "featureId": "web-cryptography",
+        "compatKey": "api.SubtleCrypto.digest"
       }
     },
     "es-errors": {
@@ -1814,11 +1920,38 @@
       "nodeFeatureId": {"moduleName": "node:fs", "exportName": "existsSync"},
       "url": {"type": "node", "id": "api/fs.html#fsexistssyncpath"}
     },
+    "fs.openAsBlob": {
+      "id": "fs.openAsBlob",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs", "exportName": "openAsBlob"},
+      "url": {"type": "node", "id": "api/fs.html#fsopenasblobpath-options"}
+    },
     "fs.promises": {
       "id": "fs.promises",
       "type": "native",
       "url": {"type": "node", "id": "api/fs.html#promises-api"},
       "nodeFeatureId": {"moduleName": "fs"}
+    },
+    "fs.promises.cp": {
+      "id": "fs.promises.cp",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs/promises", "exportName": "cp"},
+      "url": {"type": "node", "id": "api/fs.html#fspromisescpsrc-dest-options"}
+    },
+    "fs.promises.mkdir": {
+      "id": "fs.promises.mkdir",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:fs", "exportName": "mkdir"},
+      "url": {"type": "node", "id": "api/fs.html#fspromisesmkdirpath-options"}
+    },
+    "fs.promises.readdir": {
+      "id": "fs.promises.readdir",
+      "type": "native",
+      "nodeFeatureId": {
+        "moduleName": "node:fs/promises",
+        "exportName": "readdir"
+      },
+      "url": {"type": "node", "id": "api/fs.html#fspromisesreaddirpath-options"}
     },
     "fs.promises.rm": {
       "id": "fs.promises.rm",
@@ -1922,6 +2055,12 @@
         "id": "Web/JavaScript/Reference/Global_Objects/TypedArray"
       }
     },
+    "http.METHODS": {
+      "id": "http.METHODS",
+      "type": "native",
+      "url": {"type": "node", "id": "api/http.html#httpmethods"},
+      "nodeFeatureId": {"moduleName": "node:http", "exportName": "METHODS"}
+    },
     "http.STATUS_CODES": {
       "id": "http.STATUS_CODES",
       "type": "native",
@@ -1997,6 +2136,21 @@
       "url": {"type": "node", "id": "api/path.html#pathparsepath"},
       "nodeFeatureId": {"moduleName": "path", "exportName": "parse"}
     },
+    "path.relative": {
+      "id": "path.relative",
+      "type": "native",
+      "url": {"type": "node", "id": "api/path.html#pathrelativefrom-to"},
+      "nodeFeatureId": {"moduleName": "path", "exportName": "relative"}
+    },
+    "performance": {
+      "id": "performance",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/Performance"},
+      "webFeatureId": {
+        "featureId": "performance",
+        "compatKey": "api.Performance"
+      }
+    },
     "picomatch": {
       "id": "picomatch",
       "type": "documented",
@@ -2021,10 +2175,7 @@
         "type": "node",
         "id": "api/process.html#processnexttickcallback-args"
       },
-      "nodeFeatureId": {
-        "moduleName": "process",
-        "exportName": "nextTick"
-      }
+      "nodeFeatureId": {"moduleName": "process", "exportName": "nextTick"}
     },
     "queueMicrotask": {
       "id": "queueMicrotask",
@@ -2074,6 +2225,39 @@
       "url": {"type": "node", "id": "api/stream.html#streamcomposestreams"},
       "nodeFeatureId": {"moduleName": "node:stream", "exportName": "compose"}
     },
+    "stream.finished": {
+      "id": "stream.finished",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:stream", "exportName": "finished"},
+      "url": {
+        "type": "node",
+        "id": "api/stream.html#streamfinishedstream-options-callback"
+      }
+    },
+    "stream.pipeline": {
+      "id": "stream.pipeline",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:stream", "exportName": "pipeline"},
+      "url": {
+        "type": "node",
+        "id": "api/stream.html#streampipelinesource-transforms-destination-callback"
+      }
+    },
+    "streamConsumers": {
+      "id": "streamConsumers",
+      "type": "native",
+      "url": {"type": "node", "id": "api/webstreams.html#utility-consumers"},
+      "nodeFeatureId": {"moduleName": "node:stream/consumers"}
+    },
+    "streams": {
+      "id": "streams",
+      "type": "native",
+      "webFeatureId": {
+        "featureId": "streams",
+        "compatKey": "api.ReadableStream"
+      },
+      "url": {"type": "mdn", "id": "Web/API/Streams_API"}
+    },
     "string_decoder": {
       "id": "string_decoder",
       "type": "native",
@@ -2088,6 +2272,12 @@
         "featureId": "structured-clone",
         "compatKey": "api.structuredClone"
       }
+    },
+    "tty.WriteStream.prototype.getColorDepth": {
+      "id": "tty.WriteStream.prototype.getColorDepth",
+      "type": "native",
+      "nodeFeatureId": {"moduleName": "node:tty", "exportName": "WriteStream"},
+      "url": {"type": "node", "id": "api/tty.html#writestreamgetcolordepthenv"}
     },
     "util.inherits": {
       "id": "util.inherits",
@@ -2132,14 +2322,31 @@
       "moduleName": "@babel/plugin-transform-object-rest-spread",
       "replacements": ["spread_syntax"]
     },
+    "@cspotcode/source-map-support": {
+      "type": "module",
+      "moduleName": "@cspotcode/source-map-support",
+      "replacements": ["--enable-source-maps"],
+      "url": {"type": "e18e", "id": "source-map-support"}
+    },
+    "@ungap/structured-clone": {
+      "type": "module",
+      "moduleName": "@ungap/structured-clone",
+      "replacements": ["structuredClone"]
+    },
     "a-sync-waterfall": {
       "type": "module",
       "moduleName": "a-sync-waterfall",
       "replacements": ["await"]
     },
+    "abab": {"type": "module", "moduleName": "abab", "replacements": ["atob"]},
     "abort-controller": {
       "type": "module",
       "moduleName": "abort-controller",
+      "replacements": ["AbortController"]
+    },
+    "abortcontroller-polyfill": {
+      "type": "module",
+      "moduleName": "abortcontroller-polyfill",
       "replacements": ["AbortController"]
     },
     "aggregate-error": {
@@ -2181,6 +2388,16 @@
       "type": "module",
       "moduleName": "array-every",
       "replacements": ["Array.prototype.every"]
+    },
+    "array-find-index": {
+      "type": "module",
+      "moduleName": "array-find-index",
+      "replacements": ["Array.prototype.findIndex"]
+    },
+    "array-from": {
+      "type": "module",
+      "moduleName": "array-from",
+      "replacements": ["Array.from"]
     },
     "array-includes": {
       "type": "module",
@@ -2378,6 +2595,16 @@
       "moduleName": "atob-lite",
       "replacements": ["atob"]
     },
+    "auto-bind": {
+      "type": "module",
+      "moduleName": "auto-bind",
+      "replacements": ["class_field_arrow_functions"]
+    },
+    "base-64": {
+      "type": "module",
+      "moduleName": "base-64",
+      "replacements": ["btoa", "atob"]
+    },
     "big-integer": {
       "type": "module",
       "moduleName": "big-integer",
@@ -2429,6 +2656,22 @@
       "type": "module",
       "moduleName": "concat-map",
       "replacements": ["Array.prototype.flatMap"]
+    },
+    "concat-stream": {
+      "type": "module",
+      "moduleName": "concat-stream",
+      "replacements": ["streamConsumers"],
+      "url": {"type": "e18e", "id": "concat-stream"}
+    },
+    "copy-file": {
+      "type": "module",
+      "moduleName": "copy-file",
+      "replacements": ["fs.promises.cp"]
+    },
+    "cp-file": {
+      "type": "module",
+      "moduleName": "cp-file",
+      "replacements": ["fs.promises.cp"]
     },
     "crc": {
       "type": "module",
@@ -2497,6 +2740,11 @@
       "replacements": ["import.meta"],
       "url": {"type": "e18e", "id": "desm"}
     },
+    "domexception": {
+      "type": "module",
+      "moduleName": "domexception",
+      "replacements": ["DOMException"]
+    },
     "duplexer": {
       "type": "module",
       "moduleName": "duplexer",
@@ -2525,6 +2773,11 @@
       "type": "module",
       "moduleName": "encode-utf8",
       "replacements": ["TextEncoder.encode"]
+    },
+    "end-of-stream": {
+      "type": "module",
+      "moduleName": "end-of-stream",
+      "replacements": ["stream.finished"]
     },
     "ends-with": {
       "type": "module",
@@ -2646,6 +2899,11 @@
       "moduleName": "event-target-shim",
       "replacements": ["EventTarget"]
     },
+    "execall": {
+      "type": "module",
+      "moduleName": "execall",
+      "replacements": ["String.prototype.matchAll"]
+    },
     "extend-shallow": {
       "type": "module",
       "moduleName": "extend-shallow",
@@ -2656,6 +2914,17 @@
       "moduleName": "fast-json-parse",
       "replacements": ["JSON"]
     },
+    "fast-text-encoding": {
+      "type": "module",
+      "moduleName": "fast-text-encoding",
+      "replacements": ["EncodingAPI"]
+    },
+    "fetch-blob": {
+      "type": "module",
+      "moduleName": "fetch-blob",
+      "replacements": ["Blob", "File", "fs.openAsBlob"],
+      "url": {"type": "e18e", "id": "fetch-blob"}
+    },
     "filter-array": {
       "type": "module",
       "moduleName": "filter-array",
@@ -2665,6 +2934,11 @@
       "type": "module",
       "moduleName": "find-index",
       "replacements": ["Array.prototype.findIndex"]
+    },
+    "fn-name": {
+      "type": "module",
+      "moduleName": "fn-name",
+      "replacements": ["Function.prototype.name"]
     },
     "for-each": {
       "type": "module",
@@ -2680,6 +2954,18 @@
       "type": "module",
       "moduleName": "foreachasync",
       "replacements": ["for...of"]
+    },
+    "form-data": {
+      "type": "module",
+      "moduleName": "form-data",
+      "replacements": ["FormData"],
+      "url": {"type": "e18e", "id": "form-data"}
+    },
+    "formdata-polyfill": {
+      "type": "module",
+      "moduleName": "formdata-polyfill",
+      "replacements": ["FormData"],
+      "url": {"type": "e18e", "id": "form-data"}
     },
     "from": {
       "type": "module",
@@ -2700,6 +2986,11 @@
       "type": "module",
       "moduleName": "from2-string",
       "replacements": ["Readable.from"]
+    },
+    "fromentries": {
+      "type": "module",
+      "moduleName": "fromentries",
+      "replacements": ["Object.fromEntries"]
     },
     "fs-exists-sync": {
       "type": "module",
@@ -2811,6 +3102,11 @@
       "moduleName": "has-typed-arrays",
       "replacements": ["has-typed-arrays"]
     },
+    "hasha": {
+      "type": "module",
+      "moduleName": "hasha",
+      "replacements": ["crypto.createHash"]
+    },
     "hasown": {
       "type": "module",
       "moduleName": "hasown",
@@ -2820,6 +3116,11 @@
       "type": "module",
       "moduleName": "homedir-polyfill",
       "replacements": ["os.homedir"]
+    },
+    "http-status-codes": {
+      "type": "module",
+      "moduleName": "http-status-codes",
+      "replacements": ["http.STATUS_CODES"]
     },
     "ieee754": {
       "type": "module",
@@ -2842,6 +3143,11 @@
       "replacements": ["extends", "util.inherits"],
       "url": {"type": "e18e", "id": "inherits"}
     },
+    "into-stream": {
+      "type": "module",
+      "moduleName": "into-stream",
+      "replacements": ["Readable.from"]
+    },
     "is-arrayish": {
       "type": "module",
       "moduleName": "is-arrayish",
@@ -2862,15 +3168,43 @@
       "moduleName": "is-finite",
       "replacements": ["Number.isFinite"]
     },
+    "is-integer": {
+      "type": "module",
+      "moduleName": "is-integer",
+      "replacements": ["Number.isInteger"]
+    },
     "is-nan": {
       "type": "module",
       "moduleName": "is-nan",
       "replacements": ["Number.isNaN"]
     },
+    "is-path-in-cwd": {
+      "type": "module",
+      "moduleName": "is-path-in-cwd",
+      "replacements": ["path.relative"],
+      "url": {"type": "e18e", "id": "is-path-in-cwd"}
+    },
+    "is-path-inside": {
+      "type": "module",
+      "moduleName": "is-path-inside",
+      "replacements": ["path.relative"],
+      "url": {"type": "e18e", "id": "is-path-inside"}
+    },
+    "is-url": {
+      "type": "module",
+      "moduleName": "is-url",
+      "replacements": ["URL.canParse"]
+    },
     "is-url-superb": {
       "type": "module",
       "moduleName": "is-url-superb",
       "replacements": ["URL.canParse"]
+    },
+    "is-utf8": {
+      "type": "module",
+      "moduleName": "is-utf8",
+      "replacements": ["buffer.isUtf8", "TextDecoder"],
+      "url": {"type": "e18e", "id": "is-utf8"}
     },
     "isarray": {
       "type": "module",
@@ -2897,6 +3231,11 @@
       "moduleName": "iterator.prototype",
       "replacements": ["Iterator"]
     },
+    "json3": {
+      "type": "module",
+      "moduleName": "json3",
+      "replacements": ["JSON"]
+    },
     "jsonify": {
       "type": "module",
       "moduleName": "jsonify",
@@ -2912,11 +3251,7 @@
       "moduleName": "left-pad",
       "replacements": ["String.prototype.padStart"]
     },
-    "lie": {
-      "type": "module",
-      "moduleName": "lie",
-      "replacements": ["Promise"]
-    },
+    "lie": {"type": "module", "moduleName": "lie", "replacements": ["Promise"]},
     "lodash.at": {
       "type": "module",
       "moduleName": "lodash.at",
@@ -2977,6 +3312,11 @@
       "moduleName": "lodash.isnan",
       "replacements": ["Number.isNaN"]
     },
+    "lodash.issafeinteger": {
+      "type": "module",
+      "moduleName": "lodash.issafeinteger",
+      "replacements": ["Number.isSafeInteger"]
+    },
     "lodash.join": {
       "type": "module",
       "moduleName": "lodash.join",
@@ -3026,6 +3366,22 @@
       "type": "module",
       "moduleName": "long",
       "replacements": ["BigInt"]
+    },
+    "lower-case": {
+      "type": "module",
+      "moduleName": "lower-case",
+      "replacements": ["String.prototype.toLowerCase"]
+    },
+    "make-dir": {
+      "type": "module",
+      "moduleName": "make-dir",
+      "replacements": ["fs.promises.mkdir"],
+      "url": {"type": "e18e", "id": "mkdirp"}
+    },
+    "make-error": {
+      "type": "module",
+      "moduleName": "make-error",
+      "replacements": ["Error"]
     },
     "math-intrinsics": {
       "type": "module",
@@ -3092,16 +3448,48 @@
       "moduleName": "max-safe-int",
       "replacements": ["Number.MAX_SAFE_INTEGER"]
     },
+    "methods": {
+      "type": "module",
+      "moduleName": "methods",
+      "replacements": ["http.METHODS"]
+    },
     "micromatch": {
       "type": "module",
       "moduleName": "micromatch",
       "replacements": ["path.matchesGlob", "picomatch", "zeptomatch"],
       "url": {"type": "e18e", "id": "micromatch"}
     },
+    "mkdirp": {
+      "type": "module",
+      "moduleName": "mkdirp",
+      "replacements": ["fs.promises.mkdir"],
+      "url": {"type": "e18e", "id": "mkdirp"}
+    },
+    "mkdirp-classic": {
+      "type": "module",
+      "moduleName": "mkdirp-classic",
+      "replacements": ["fs.promises.mkdir"],
+      "url": {"type": "e18e", "id": "mkdirp"}
+    },
+    "mz": {
+      "type": "module",
+      "moduleName": "mz",
+      "replacements": ["fs.promises"]
+    },
     "native-promise-only": {
       "type": "module",
       "moduleName": "native-promise-only",
       "replacements": ["Promise"]
+    },
+    "ncp": {
+      "type": "module",
+      "moduleName": "ncp",
+      "replacements": ["fs.promises.cp"]
+    },
+    "node-abort-controller": {
+      "type": "module",
+      "moduleName": "node-abort-controller",
+      "replacements": ["AbortController"]
     },
     "node-domexception": {
       "type": "module",
@@ -3127,6 +3515,11 @@
       "type": "module",
       "moduleName": "number-is-integer",
       "replacements": ["Number.isInteger"]
+    },
+    "number-is-nan": {
+      "type": "module",
+      "moduleName": "number-is-nan",
+      "replacements": ["Number.isNaN"]
     },
     "number.isfinite": {
       "type": "module",
@@ -3233,6 +3626,11 @@
       "moduleName": "os-homedir",
       "replacements": ["os.homedir"]
     },
+    "os-locale": {
+      "type": "module",
+      "moduleName": "os-locale",
+      "replacements": ["Intl.DateTimeFormat.prototype.resolvedOptions"]
+    },
     "os-tmpdir": {
       "type": "module",
       "moduleName": "os-tmpdir",
@@ -3243,10 +3641,30 @@
       "moduleName": "own-keys",
       "replacements": ["Reflect.ownKeys"]
     },
+    "p-any": {
+      "type": "module",
+      "moduleName": "p-any",
+      "replacements": ["Promise.any"]
+    },
     "p-defer": {
       "type": "module",
       "moduleName": "p-defer",
       "replacements": ["Promise.withResolvers"]
+    },
+    "p-finally": {
+      "type": "module",
+      "moduleName": "p-finally",
+      "replacements": ["Promise.prototype.finally"]
+    },
+    "p-map-series": {
+      "type": "module",
+      "moduleName": "p-map-series",
+      "replacements": ["Array.fromAsync"]
+    },
+    "p-reflect": {
+      "type": "module",
+      "moduleName": "p-reflect",
+      "replacements": ["Promise.allSettled"]
     },
     "p-try": {
       "type": "module",
@@ -3258,6 +3676,11 @@
       "moduleName": "pad-left",
       "replacements": ["String.prototype.padStart"]
     },
+    "pad-right": {
+      "type": "module",
+      "moduleName": "pad-right",
+      "replacements": ["String.prototype.padEnd"]
+    },
     "parseint": {
       "type": "module",
       "moduleName": "parseint",
@@ -3268,10 +3691,21 @@
       "moduleName": "path-is-absolute",
       "replacements": ["path.isAbsolute"]
     },
+    "path-is-inside": {
+      "type": "module",
+      "moduleName": "path-is-inside",
+      "replacements": ["path.relative"],
+      "url": {"type": "e18e", "id": "is-path-inside"}
+    },
     "path-parse": {
       "type": "module",
       "moduleName": "path-parse",
       "replacements": ["path.parse"]
+    },
+    "performance-now": {
+      "type": "module",
+      "moduleName": "performance-now",
+      "replacements": ["performance"]
     },
     "pify": {
       "type": "module",
@@ -3323,6 +3757,11 @@
       "moduleName": "promish",
       "replacements": ["Promise"]
     },
+    "pump": {
+      "type": "module",
+      "moduleName": "pump",
+      "replacements": ["stream.pipeline"]
+    },
     "queue-microtask": {
       "type": "module",
       "moduleName": "queue-microtask",
@@ -3353,6 +3792,11 @@
       "moduleName": "randomfill",
       "replacements": ["crypto.randomFill"]
     },
+    "recursive-readdir": {
+      "type": "module",
+      "moduleName": "recursive-readdir",
+      "replacements": ["fs.promises.readdir"]
+    },
     "reflect.getprototypeof": {
       "type": "module",
       "moduleName": "reflect.getprototypeof",
@@ -3378,6 +3822,11 @@
       "moduleName": "repeat-string",
       "replacements": ["String.prototype.repeat"]
     },
+    "repeating": {
+      "type": "module",
+      "moduleName": "repeating",
+      "replacements": ["String.prototype.repeat"]
+    },
     "safe-buffer": {
       "type": "module",
       "moduleName": "safe-buffer",
@@ -3393,6 +3842,23 @@
       "moduleName": "setprototypeof",
       "replacements": ["Object.setPrototypeOf"]
     },
+    "sha1": {
+      "type": "module",
+      "moduleName": "sha1",
+      "replacements": ["crypto.subtle.digest"]
+    },
+    "simple-concat": {
+      "type": "module",
+      "moduleName": "simple-concat",
+      "replacements": ["streamConsumers"],
+      "url": {"type": "e18e", "id": "concat-stream"}
+    },
+    "source-map-support": {
+      "type": "module",
+      "moduleName": "source-map-support",
+      "replacements": ["--enable-source-maps"],
+      "url": {"type": "e18e", "id": "source-map-support"}
+    },
     "starts-with": {
       "type": "module",
       "moduleName": "starts-with",
@@ -3407,6 +3873,11 @@
       "type": "module",
       "moduleName": "stream-shift",
       "replacements": ["Readable.read"]
+    },
+    "stream-to-array": {
+      "type": "module",
+      "moduleName": "stream-to-array",
+      "replacements": ["Array.fromAsync"]
     },
     "string.prototype.at": {
       "type": "module",
@@ -3503,6 +3974,11 @@
       "moduleName": "string_decoder",
       "replacements": ["string_decoder"]
     },
+    "supports-color": {
+      "type": "module",
+      "moduleName": "supports-color",
+      "replacements": ["tty.WriteStream.prototype.getColorDepth"]
+    },
     "symbol.prototype.description": {
       "type": "module",
       "moduleName": "symbol.prototype.description",
@@ -3512,6 +3988,26 @@
       "type": "module",
       "moduleName": "text-decoding",
       "replacements": ["TextDecoder"]
+    },
+    "text-encoding": {
+      "type": "module",
+      "moduleName": "text-encoding",
+      "replacements": ["EncodingAPI"]
+    },
+    "text-encoding-utf-8": {
+      "type": "module",
+      "moduleName": "text-encoding-utf-8",
+      "replacements": ["EncodingAPI"]
+    },
+    "thenify": {
+      "type": "module",
+      "moduleName": "thenify",
+      "replacements": ["util.promisify"]
+    },
+    "thenify-all": {
+      "type": "module",
+      "moduleName": "thenify-all",
+      "replacements": ["util.promisify"]
     },
     "through2-map": {
       "type": "module",
@@ -3523,11 +4019,21 @@
       "moduleName": "time-stamp",
       "replacements": ["Intl.DateTimeFormat"]
     },
+    "timeout-signal": {
+      "type": "module",
+      "moduleName": "timeout-signal",
+      "replacements": ["AbortSignal.timeout"]
+    },
     "timezone-support": {
       "type": "module",
       "moduleName": "timezone-support",
       "replacements": ["Temporal"],
       "url": {"type": "e18e", "id": "timezone-support"}
+    },
+    "to-array": {
+      "type": "module",
+      "moduleName": "to-array",
+      "replacements": ["Array.from"]
     },
     "to-buffer": {
       "type": "module",
@@ -3539,10 +4045,20 @@
       "moduleName": "to-data-view",
       "replacements": ["DataView"]
     },
+    "to-readable-stream": {
+      "type": "module",
+      "moduleName": "to-readable-stream",
+      "replacements": ["Readable.from"]
+    },
     "trim": {
       "type": "module",
       "moduleName": "trim",
       "replacements": ["String.prototype.trim"]
+    },
+    "trim-right": {
+      "type": "module",
+      "moduleName": "trim-right",
+      "replacements": ["String.prototype.trimEnd"]
     },
     "tweetnacl": {
       "type": "module",
@@ -3585,25 +4101,75 @@
       "moduleName": "typedarray.prototype.slice",
       "replacements": ["%TypedArray%.prototype.slice"]
     },
+    "unpipe": {
+      "type": "module",
+      "moduleName": "unpipe",
+      "replacements": ["Readable.unpipe"]
+    },
+    "upper-case": {
+      "type": "module",
+      "moduleName": "upper-case",
+      "replacements": ["String.prototype.toUpperCase"]
+    },
     "url-parse": {
       "type": "module",
       "moduleName": "url-parse",
       "replacements": ["URL"]
+    },
+    "url-polyfill": {
+      "type": "module",
+      "moduleName": "url-polyfill",
+      "replacements": ["URL"]
+    },
+    "user-home": {
+      "type": "module",
+      "moduleName": "user-home",
+      "replacements": ["os.homedir"]
+    },
+    "util-extend": {
+      "type": "module",
+      "moduleName": "util-extend",
+      "replacements": ["Object.assign"]
+    },
+    "util-promisify": {
+      "type": "module",
+      "moduleName": "util-promisify",
+      "replacements": ["util.promisify"]
     },
     "util.promisify": {
       "type": "module",
       "moduleName": "util.promisify",
       "replacements": ["util.promisify"]
     },
+    "utils-merge": {
+      "type": "module",
+      "moduleName": "utils-merge",
+      "replacements": ["spread_syntax"]
+    },
     "validate.io-array": {
       "type": "module",
       "moduleName": "validate.io-array",
       "replacements": ["Array.isArray"]
     },
+    "validate.io-integer": {
+      "type": "module",
+      "moduleName": "validate.io-integer",
+      "replacements": ["Number.isInteger"]
+    },
+    "w3c-hr-time": {
+      "type": "module",
+      "moduleName": "w3c-hr-time",
+      "replacements": ["performance"]
+    },
     "weak-map": {
       "type": "module",
       "moduleName": "weak-map",
       "replacements": ["WeakMap"]
+    },
+    "web-streams-polyfill": {
+      "type": "module",
+      "moduleName": "web-streams-polyfill",
+      "replacements": ["streams"]
     },
     "whatwg-url": {
       "type": "module",
