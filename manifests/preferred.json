@@ -2911,6 +2911,12 @@
       "replacements": ["tsc"],
       "url": {"type": "e18e", "id": "tsc"}
     },
+    "tslint": {
+      "type": "module",
+      "moduleName": "tslint",
+      "replacements": ["eslint", "typescript-eslint"],
+      "url": {"type": "e18e", "id": "tslint"}
+    },
     "tsup": {
       "type": "module",
       "moduleName": "tsup",
