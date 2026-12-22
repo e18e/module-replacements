@@ -72,6 +72,12 @@
       "replacements": ["fetch", "ofetch", "ky"],
       "url": {"type": "e18e", "id": "fetch"}
     },
+    "babel-eslint": {
+      "type": "module",
+      "moduleName": "babel-eslint",
+      "replacements": ["@babel/eslint-parser"],
+      "url": {"type": "e18e", "id": "babel-eslint"}
+    },
     "bcrypt": {
       "type": "module",
       "moduleName": "bcrypt",
@@ -3066,6 +3072,11 @@
       "id": "@11ty/gray-matter",
       "type": "documented",
       "replacementModule": "@11ty/gray-matter"
+    },
+    "@babel/eslint-parser": {
+      "id": "@babel/eslint-parser",
+      "type": "documented",
+      "replacementModule": "@babel/eslint-parser"
     },
     "@eslint-community/eslint-plugin-eslint-comments": {
       "id": "@eslint-community/eslint-plugin-eslint-comments",
