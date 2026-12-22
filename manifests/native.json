@@ -1440,6 +1440,15 @@
         "compatKey": "javascript.builtins.RegExp.flags"
       }
     },
+    "ResizeObserver": {
+      "id": "ResizeObserver",
+      "type": "native",
+      "url": {"type": "mdn", "id": "Web/API/ResizeObserver"},
+      "webFeatureId": {
+        "featureId": "resize-observer",
+        "compatKey": "api.ResizeObserver"
+      }
+    },
     "Set": {
       "id": "Set",
       "type": "native",
@@ -3864,6 +3873,11 @@
       "type": "module",
       "moduleName": "repeating",
       "replacements": ["String.prototype.repeat"]
+    },
+    "resize-observer-polyfill": {
+      "type": "module",
+      "moduleName": "resize-observer-polyfill",
+      "replacements": ["ResizeObserver"]
     },
     "rsvp": {
       "type": "module",
