@@ -155,7 +155,8 @@ for (const manifest of readdirSync('manifests')
       for (const guide of candidates) {
         if (
           !isGuideRelevantToReplacement(id, page, guide) ||
-          text.includes('/guides/' + guide + '/')
+          text.includes('/guides/' + guide + '/') ||
+          text.includes('/guides/' + guide + '.md')
         ) {
           continue;
         }
