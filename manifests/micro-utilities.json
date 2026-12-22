@@ -903,8 +903,8 @@
     "snippet::unix-paths": {
       "id": "snippet::unix-paths",
       "type": "simple",
-      "description": "You can check the start of a path for the Windows extended-length path prefix and if it's not present, replace backslashes with forward slashes.",
-      "example": "path.startsWith('\\\\\\\\?\\\\') ? path : path.replace(/\\\\/g, '/')"
+      "description": "You can replace backslashes with forward slashes using `String.prototype.replaceAll`, leaving Windows extended-length paths (starting with `\\\\?\\`) unchanged.",
+      "example": "const toUnixPath = (path) => path.startsWith('\\\\\\\\?\\\\') ? path : path.replaceAll('\\\\', '/')"
     },
     "snippet::uppercase-first-character": {
       "id": "snippet::uppercase-first-character",
@@ -1109,6 +1109,11 @@
       "type": "module",
       "moduleName": "english-days",
       "replacements": ["snippet::english-days"]
+    },
+    "ensure-posix-path": {
+      "type": "module",
+      "moduleName": "ensure-posix-path",
+      "replacements": ["snippet::unix-paths"]
     },
     "err-code": {
       "type": "module",
