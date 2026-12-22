@@ -132,6 +132,12 @@
       "replacements": ["util.styleText", "picocolors", "ansis"],
       "url": {"type": "e18e", "id": "chalk"}
     },
+    "circular-json": {
+      "type": "module",
+      "moduleName": "circular-json",
+      "replacements": ["flatted"],
+      "url": {"type": "e18e", "id": "circular-json"}
+    },
     "classnames": {
       "type": "module",
       "moduleName": "classnames",
@@ -2693,6 +2699,12 @@
       "replacements": ["crypto.timingSafeEqual"],
       "url": {"type": "e18e", "id": "buffer-equal-constant-time"}
     },
+    "sane": {
+      "type": "module",
+      "moduleName": "sane",
+      "replacements": ["chokidar"],
+      "url": {"type": "e18e", "id": "sane"}
+    },
     "scmp": {
       "type": "module",
       "moduleName": "scmp",
@@ -2910,6 +2922,12 @@
       "moduleName": "tsc",
       "replacements": ["tsc"],
       "url": {"type": "e18e", "id": "tsc"}
+    },
+    "tslint": {
+      "type": "module",
+      "moduleName": "tslint",
+      "replacements": ["typescript-eslint"],
+      "url": {"type": "e18e", "id": "tslint"}
     },
     "tsup": {
       "type": "module",
@@ -3347,6 +3365,11 @@
       "url": "https://bun.com/docs/test"
     },
     "cac": {"id": "cac", "type": "documented", "replacementModule": "cac"},
+    "chokidar": {
+      "id": "chokidar",
+      "type": "documented",
+      "replacementModule": "chokidar"
+    },
     "cleye": {
       "id": "cleye",
       "type": "documented",
@@ -3548,6 +3571,11 @@
       "id": "find-proc",
       "type": "documented",
       "replacementModule": "find-proc"
+    },
+    "flatted": {
+      "id": "flatted",
+      "type": "documented",
+      "replacementModule": "flatted"
     },
     "fs": {
       "id": "fs",
@@ -3981,6 +4009,11 @@
       "id": "typescript",
       "type": "documented",
       "replacementModule": "typescript"
+    },
+    "typescript-eslint": {
+      "id": "typescript-eslint",
+      "type": "documented",
+      "replacementModule": "typescript-eslint"
     },
     "unicode-segmenter": {
       "id": "unicode-segmenter",

@@ -1473,6 +1473,18 @@
         "compatKey": "javascript.builtins.String.at"
       }
     },
+    "String.prototype.codePointAt": {
+      "id": "String.prototype.codePointAt",
+      "type": "native",
+      "url": {
+        "type": "mdn",
+        "id": "Web/JavaScript/Reference/Global_Objects/String/codePointAt"
+      },
+      "webFeatureId": {
+        "featureId": "string-codepoint",
+        "compatKey": "javascript.builtins.String.codePointAt"
+      }
+    },
     "String.prototype.endsWith": {
       "id": "String.prototype.endsWith",
       "type": "native",
@@ -2145,6 +2157,12 @@
       "url": {"type": "node", "id": "api/path.html#pathparsepath"},
       "nodeFeatureId": {"moduleName": "path", "exportName": "parse"}
     },
+    "path.posix": {
+      "id": "path.posix",
+      "type": "native",
+      "url": {"type": "node", "id": "api/path.html#pathposix"},
+      "nodeFeatureId": {"moduleName": "path", "exportName": "posix"}
+    },
     "path.relative": {
       "id": "path.relative",
       "type": "native",
@@ -2655,6 +2673,11 @@
       "moduleName": "clone-deep",
       "replacements": ["structuredClone"]
     },
+    "code-point-at": {
+      "type": "module",
+      "moduleName": "code-point-at",
+      "replacements": ["String.prototype.codePointAt"]
+    },
     "collection-map": {
       "type": "module",
       "moduleName": "collection-map",
@@ -3156,6 +3179,11 @@
       "type": "module",
       "moduleName": "into-stream",
       "replacements": ["Readable.from"]
+    },
+    "is-absolute": {
+      "type": "module",
+      "moduleName": "is-absolute",
+      "replacements": ["path.isAbsolute"]
     },
     "is-arrayish": {
       "type": "module",
@@ -3711,6 +3739,11 @@
       "moduleName": "path-parse",
       "replacements": ["path.parse"]
     },
+    "path-posix": {
+      "type": "module",
+      "moduleName": "path-posix",
+      "replacements": ["path.posix"]
+    },
     "performance-now": {
       "type": "module",
       "moduleName": "performance-now",
@@ -3765,6 +3798,11 @@
       "type": "module",
       "moduleName": "promish",
       "replacements": ["Promise"]
+    },
+    "pseudomap": {
+      "type": "module",
+      "moduleName": "pseudomap",
+      "replacements": ["Map"]
     },
     "pump": {
       "type": "module",
@@ -3840,6 +3878,11 @@
       "type": "module",
       "moduleName": "resize-observer-polyfill",
       "replacements": ["ResizeObserver"]
+    },
+    "rsvp": {
+      "type": "module",
+      "moduleName": "rsvp",
+      "replacements": ["Promise"]
     },
     "safe-buffer": {
       "type": "module",

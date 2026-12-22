@@ -462,6 +462,12 @@
       "description": "You can use `typeof` to check if a value is an object and `Object.getPrototypeOf` to ensure it's a plain object.",
       "example": "const isObject = (obj) => obj && typeof obj === \"object\" && (Object.getPrototypeOf(obj) === null || Object.getPrototypeOf(obj) === Object.prototype);"
     },
+    "snippet::is-object-and-not-regexp": {
+      "id": "snippet::is-object-and-not-regexp",
+      "type": "simple",
+      "description": "You can use `typeof` to check if a value is an object and is not a `RegExp`.",
+      "example": "const isObjectAndNotRegExp = (v) => v != null && typeof v === \"object\" && v.constructor !== RegExp"
+    },
     "snippet::is-object-or-function": {
       "id": "snippet::is-object-or-function",
       "type": "simple",
@@ -897,8 +903,8 @@
     "snippet::unix-paths": {
       "id": "snippet::unix-paths",
       "type": "simple",
-      "description": "You can check the start of a path for the Windows extended-length path prefix and if it's not present, replace backslashes with forward slashes.",
-      "example": "path.startsWith('\\\\\\\\?\\\\') ? path : path.replace(/\\\\/g, '/')"
+      "description": "You can replace backslashes with forward slashes using `String.prototype.replaceAll`, leaving Windows extended-length paths (starting with `\\\\?\\`) unchanged.",
+      "example": "const toUnixPath = (path) => path.startsWith('\\\\\\\\?\\\\') ? path : path.replaceAll('\\\\', '/')"
     },
     "snippet::uppercase-first-character": {
       "id": "snippet::uppercase-first-character",
@@ -1103,6 +1109,11 @@
       "type": "module",
       "moduleName": "english-days",
       "replacements": ["snippet::english-days"]
+    },
+    "ensure-posix-path": {
+      "type": "module",
+      "moduleName": "ensure-posix-path",
+      "replacements": ["snippet::unix-paths"]
     },
     "err-code": {
       "type": "module",
@@ -1718,6 +1729,11 @@
       "type": "module",
       "moduleName": "object.reduce",
       "replacements": ["snippet::object-reduce"]
+    },
+    "objectorarray": {
+      "type": "module",
+      "moduleName": "objectorarray",
+      "replacements": ["snippet::is-object-and-not-regexp"]
     },
     "once": {
       "type": "module",
