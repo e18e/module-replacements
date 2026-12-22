@@ -104,3 +104,14 @@ We currently validate the data through a set of lint scripts which you can run w
 - Documentation is up to date
 
 These checks are not exhaustive, we will also validate other things and do some manual checks when reviewing PRs.
+
+## Syncing with Modern Web Guidance
+
+The [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) project has a lot of overlap with this dataset. They provide guidance around modern web features to help agents and humans adopt more modern APIs/syntax.
+
+Our `native` replacements often define a `webFeatureId`. This ID is used to lookup the web feature in the `web-features` dataset, which is also used by Modern Web Guidance. Each of MWG's guides has one or more feature IDs in the markdown frontmatter.
+
+Using these IDs, we have a script (`./scripts/compare-mwg.ts`) which compares the two and flags any potential contributions to either side:
+
+- If a native replacement has available guidance for the same `webFeatureId` in MWG, we could link to it in the replacement's documentation
+- If a native replacement has a `webFeatureId` that isn't covered in MWG, we could contribute a guide or update an existing guide to cover it

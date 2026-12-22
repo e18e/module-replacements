@@ -4034,6 +4034,10 @@
     "unicodeClassEscape": {
       "id": "unicodeClassEscape",
       "type": "native",
+      "webFeatureId": {
+        "featureId": "regexp",
+        "compatKey": "javascript.builtins.RegExp.unicodeSets"
+      },
       "url": {
         "type": "mdn",
         "id": "Web/JavaScript/Reference/Regular_expressions/Unicode_character_class_escape"
