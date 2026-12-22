@@ -2542,6 +2542,12 @@
       "replacements": ["@playwright/test", "webdriverio"],
       "url": {"type": "e18e", "id": "protractor"}
     },
+    "ps-tree": {
+      "type": "module",
+      "moduleName": "ps-tree",
+      "replacements": ["tinyps"],
+      "url": {"type": "e18e", "id": "ps-tree"}
+    },
     "q": {
       "type": "module",
       "moduleName": "q",
