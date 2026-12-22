@@ -2911,6 +2911,12 @@
       "replacements": ["tsc"],
       "url": {"type": "e18e", "id": "tsc"}
     },
+    "tslint": {
+      "type": "module",
+      "moduleName": "tslint",
+      "replacements": ["typescript-eslint"],
+      "url": {"type": "e18e", "id": "tslint"}
+    },
     "tsup": {
       "type": "module",
       "moduleName": "tsup",
@@ -3981,6 +3987,11 @@
       "id": "typescript",
       "type": "documented",
       "replacementModule": "typescript"
+    },
+    "typescript-eslint": {
+      "id": "typescript-eslint",
+      "type": "documented",
+      "replacementModule": "typescript-eslint"
     },
     "unicode-segmenter": {
       "id": "unicode-segmenter",
