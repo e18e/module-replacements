@@ -59,7 +59,7 @@ for (const file of readdirSync(guidesPath, {
 }
 const pages = new Map<string, Set<string>>();
 const gaps = new Map<string, Set<string>>();
-const cutoff = new Date().getUTCFullYear() - 4;
+const cutoff = 2022;
 
 // Basically exclude some special cases that cause false positives
 function isGuideRelevantToReplacement(
