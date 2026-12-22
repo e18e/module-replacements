@@ -47,7 +47,7 @@ for (const file of readdirSync(guidesPath, {
   guidanceBodies.set(guide, body);
   // MWG currently uses one unquoted ID per line.
   const list = (header + '\n').match(
-    /^web-feature-ids:[ \t]*\n((?:[ \t]+- .+\n?)+)/m
+    /^web-feature-ids:[ \t]*\n((?:[ \t]*- .+\n?)+)/m
   );
   for (const line of list?.[1].trim().split('\n') ?? []) {
     const id = line.trim().slice(2).trim();
