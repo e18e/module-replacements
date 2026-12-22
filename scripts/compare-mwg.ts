@@ -92,6 +92,7 @@ function isGuideRelevantToReplacement(
   }
   if (
     id.startsWith('crypto') &&
+    id !== 'crypto.subtle' &&
     ['security/client-side-encryption', 'security/digital-signatures'].includes(
       guide
     )
