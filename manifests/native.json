@@ -3785,6 +3785,11 @@
       "moduleName": "promish",
       "replacements": ["Promise"]
     },
+    "pseudomap": {
+      "type": "module",
+      "moduleName": "pseudomap",
+      "replacements": ["Map"]
+    },
     "pump": {
       "type": "module",
       "moduleName": "pump",
