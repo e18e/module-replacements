@@ -3171,6 +3171,11 @@
       "moduleName": "into-stream",
       "replacements": ["Readable.from"]
     },
+    "is-absolute": {
+      "type": "module",
+      "moduleName": "is-absolute",
+      "replacements": ["path.isAbsolute"]
+    },
     "is-arrayish": {
       "type": "module",
       "moduleName": "is-arrayish",
