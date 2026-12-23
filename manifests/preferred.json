@@ -612,6 +612,16 @@
       "replacements": ["empathic"],
       "url": {"type": "e18e", "id": "has-yarn"}
     },
+    "hash.js": {
+      "type": "module",
+      "moduleName": "hash.js",
+      "replacements": [
+        "crypto.createHash",
+        "crypto.subtle.digest",
+        "@noble/hashes"
+      ],
+      "url": {"type": "e18e", "id": "hash-js"}
+    },
     "html-webpack-plugin": {
       "type": "module",
       "moduleName": "html-webpack-plugin",
