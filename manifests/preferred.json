@@ -36,6 +36,12 @@
       "replacements": ["node:stream"],
       "url": {"type": "e18e", "id": "through"}
     },
+    "@storybook/test-runner": {
+      "type": "module",
+      "moduleName": "@storybook/test-runner",
+      "replacements": ["@storybook/addon-vitest"],
+      "url": {"type": "e18e", "id": "storybook-test-runner"}
+    },
     "@supabase/node-fetch": {
       "type": "module",
       "moduleName": "@supabase/node-fetch",
@@ -3152,6 +3158,11 @@
       "id": "@rollup/plugin-terser",
       "type": "documented",
       "replacementModule": "@rollup/plugin-terser"
+    },
+    "@storybook/addon-vitest": {
+      "id": "@storybook/addon-vitest",
+      "type": "documented",
+      "replacementModule": "@storybook/addon-vitest"
     },
     "@vitest/eslint-plugin": {
       "id": "@vitest/eslint-plugin",
