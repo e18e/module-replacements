@@ -2145,6 +2145,12 @@
         "compatKey": "javascript.builtins.parseInt"
       }
     },
+    "path.dirname": {
+      "id": "path.dirname",
+      "type": "native",
+      "url": {"type": "node", "id": "api/path.html#pathdirnamepath"},
+      "nodeFeatureId": {"moduleName": "path", "exportName": "dirname"}
+    },
     "path.isAbsolute": {
       "id": "path.isAbsolute",
       "type": "native",
@@ -3736,6 +3742,11 @@
       "type": "module",
       "moduleName": "parseint",
       "replacements": ["parseInt"]
+    },
+    "path-dirname": {
+      "type": "module",
+      "moduleName": "path-dirname",
+      "replacements": ["path.dirname"]
     },
     "path-is-absolute": {
       "type": "module",
