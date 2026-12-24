@@ -20,6 +20,6 @@ description: Modern alternative to the nitropack package
 ```
 
 ```ts
-import { defineNitroConfig } from "nitropack/config" // [!code --]
-import { defineConfig } from "nitro" // [!code ++]
+import { defineNitroConfig } from 'nitropack/config' // [!code --]
+import { defineConfig } from 'nitro' // [!code ++]
 ```
