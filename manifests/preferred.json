@@ -620,7 +620,7 @@
         "crypto.subtle.digest",
         "@noble/hashes"
       ],
-      "url": {"type": "e18e", "id": "hash-js"}
+      "url": {"type": "e18e", "id": "create-hash"}
     },
     "html-webpack-plugin": {
       "type": "module",
