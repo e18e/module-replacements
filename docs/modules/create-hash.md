@@ -1,8 +1,8 @@
 ---
-description: Modern alternatives to the `create-hash` package for hashing
+description: Modern alternatives to `create-hash` and similar hashing packages
 ---
 
-# Replacements for `create-hash`
+# Replacements for `create-hash` and similar hashing packages
 
 **Motivation:** `create-hash` is the crypto-browserify version of Node's `createHash`, which is built into Node.js, and browsers can hash with the Web Crypto API.
 
