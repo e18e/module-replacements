@@ -509,7 +509,7 @@
     "find-process": {
       "type": "module",
       "moduleName": "find-process",
-      "replacements": ["find-proc"],
+      "replacements": ["tinyps", "find-proc"],
       "url": {"type": "e18e", "id": "find-process"}
     },
     "find-up": {
@@ -2558,6 +2558,12 @@
       "replacements": ["package-manager-detector"],
       "url": {"type": "e18e", "id": "detect-package-manager"}
     },
+    "process-ancestry": {
+      "type": "module",
+      "moduleName": "process-ancestry",
+      "replacements": ["tinyps"],
+      "url": {"type": "e18e", "id": "process-ancestry"}
+    },
     "prop-types": {
       "type": "module",
       "moduleName": "prop-types",
@@ -2569,6 +2575,12 @@
       "moduleName": "protractor",
       "replacements": ["@playwright/test", "webdriverio"],
       "url": {"type": "e18e", "id": "protractor"}
+    },
+    "ps-tree": {
+      "type": "module",
+      "moduleName": "ps-tree",
+      "replacements": ["tinyps"],
+      "url": {"type": "e18e", "id": "ps-tree"}
     },
     "q": {
       "type": "module",
@@ -4031,6 +4043,11 @@
       "id": "tinyhttp",
       "type": "documented",
       "replacementModule": "@tinyhttp/app"
+    },
+    "tinyps": {
+      "id": "tinyps",
+      "type": "documented",
+      "replacementModule": "tinyps"
     },
     "ts-graphviz": {
       "id": "ts-graphviz",
