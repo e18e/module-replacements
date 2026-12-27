@@ -2428,6 +2428,12 @@
       "replacements": ["day.js", "date-fns", "luxon", "Date", "Temporal"],
       "url": {"type": "e18e", "id": "moment"}
     },
+    "nitropack": {
+      "type": "module",
+      "moduleName": "nitropack",
+      "replacements": ["nitro"],
+      "url": {"type": "e18e", "id": "nitropack"}
+    },
     "node-fetch": {
       "type": "module",
       "moduleName": "node-fetch",
@@ -3779,6 +3785,11 @@
       "id": "neotraverse",
       "type": "documented",
       "replacementModule": "neotraverse"
+    },
+    "nitro": {
+      "id": "nitro",
+      "type": "documented",
+      "replacementModule": "nitro"
     },
     "node:crypto": {
       "id": "node:crypto",
