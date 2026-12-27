@@ -90,6 +90,12 @@
       "replacements": ["bcryptjs", "node:crypto", "crypto", "Bun.CryptoHasher"],
       "url": {"type": "e18e", "id": "bcrypt"}
     },
+    "benchmark": {
+      "type": "module",
+      "moduleName": "benchmark",
+      "replacements": ["tinybench"],
+      "url": {"type": "e18e", "id": "benchmark"}
+    },
     "bluebird": {
       "type": "module",
       "moduleName": "bluebird",
@@ -4030,6 +4036,11 @@
       "id": "tiny-open",
       "type": "documented",
       "replacementModule": "tiny-open"
+    },
+    "tinybench": {
+      "id": "tinybench",
+      "type": "documented",
+      "replacementModule": "tinybench"
     },
     "tinyclip": {
       "id": "tinyclip",
