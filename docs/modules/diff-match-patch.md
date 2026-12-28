@@ -6,7 +6,7 @@ description: Modern alternative to diff-match-patch for comparing and patching t
 
 ## `diff-match-patch-es`
 
-[`diff-match-patch-es`](https://github.com/antfu/diff-match-patch-es) is a maintained, ESM only port of `diff-match-patch`. The class methods are now separate functions with camelCase names, and settings such as `Diff_Timeout` are passed as options.
+[`diff-match-patch-es`](https://github.com/made-in-common/diff-match-patch-es) is a maintained, ESM only port of `diff-match-patch`. The class methods are now separate functions with camelCase names, and settings such as `Diff_Timeout` are passed as options.
 
 ```ts
 import DiffMatchPatch from 'diff-match-patch' // [!code --]
