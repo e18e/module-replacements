@@ -338,6 +338,12 @@
       "replacements": ["node:stream"],
       "url": {"type": "e18e", "id": "dev-null"}
     },
+    "diff-match-patch": {
+      "type": "module",
+      "moduleName": "diff-match-patch",
+      "replacements": ["diff-match-patch-es"],
+      "url": {"type": "e18e", "id": "diff-match-patch"}
+    },
     "dot-prop": {
       "type": "module",
       "moduleName": "dot-prop",
@@ -3525,6 +3531,11 @@
       "id": "dequal",
       "type": "documented",
       "replacementModule": "dequal"
+    },
+    "diff-match-patch-es": {
+      "id": "diff-match-patch-es",
+      "type": "documented",
+      "replacementModule": "diff-match-patch-es"
     },
     "dlv": {"id": "dlv", "type": "documented", "replacementModule": "dlv"},
     "dset": {"id": "dset", "type": "documented", "replacementModule": "dset"},
