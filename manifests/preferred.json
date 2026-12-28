@@ -2450,6 +2450,12 @@
       "replacements": ["day.js", "date-fns", "luxon", "Date", "Temporal"],
       "url": {"type": "e18e", "id": "moment"}
     },
+    "my-ua-parser": {
+      "type": "module",
+      "moduleName": "my-ua-parser",
+      "replacements": ["ua-parser-modern"],
+      "url": {"type": "e18e", "id": "ua-parser-js"}
+    },
     "nitropack": {
       "type": "module",
       "moduleName": "nitropack",
@@ -2986,6 +2992,12 @@
       "moduleName": "tsup",
       "replacements": ["tsdown"],
       "url": {"type": "e18e", "id": "tsup"}
+    },
+    "ua-parser-js": {
+      "type": "module",
+      "moduleName": "ua-parser-js",
+      "replacements": ["ua-parser-modern"],
+      "url": {"type": "e18e", "id": "ua-parser-js"}
     },
     "uid-safe": {
       "type": "module",
@@ -4092,6 +4104,11 @@
       "id": "typescript-eslint",
       "type": "documented",
       "replacementModule": "typescript-eslint"
+    },
+    "ua-parser-modern": {
+      "id": "ua-parser-modern",
+      "type": "documented",
+      "replacementModule": "ua-parser-modern"
     },
     "unicode-segmenter": {
       "id": "unicode-segmenter",
