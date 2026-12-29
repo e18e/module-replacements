@@ -2757,6 +2757,12 @@
       "replacements": ["@rollup/plugin-terser"],
       "url": {"type": "e18e", "id": "rollup-plugin-terser"}
     },
+    "rollup-plugin-typescript": {
+      "type": "module",
+      "moduleName": "rollup-plugin-typescript",
+      "replacements": ["@rollup/plugin-typescript"],
+      "url": {"type": "e18e", "id": "rollup-plugin-typescript"}
+    },
     "safe-compare": {
       "type": "module",
       "moduleName": "safe-compare",
@@ -3216,6 +3222,11 @@
       "id": "@rollup/plugin-terser",
       "type": "documented",
       "replacementModule": "@rollup/plugin-terser"
+    },
+    "@rollup/plugin-typescript": {
+      "id": "@rollup/plugin-typescript",
+      "type": "documented",
+      "replacementModule": "@rollup/plugin-typescript"
     },
     "@storybook/addon-vitest": {
       "id": "@storybook/addon-vitest",
