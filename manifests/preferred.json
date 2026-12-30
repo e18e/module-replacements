@@ -2769,6 +2769,12 @@
       "replacements": ["crypto.timingSafeEqual"],
       "url": {"type": "e18e", "id": "buffer-equal-constant-time"}
     },
+    "sandwich-stream": {
+      "type": "module",
+      "moduleName": "sandwich-stream",
+      "replacements": ["node:stream"],
+      "url": {"type": "e18e", "id": "sandwich-stream"}
+    },
     "sane": {
       "type": "module",
       "moduleName": "sane",
