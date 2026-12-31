@@ -3723,6 +3723,11 @@
       "moduleName": "p-reflect",
       "replacements": ["Promise.allSettled"]
     },
+    "p-settle": {
+      "type": "module",
+      "moduleName": "p-settle",
+      "replacements": ["Promise.allSettled"]
+    },
     "p-try": {
       "type": "module",
       "moduleName": "p-try",
